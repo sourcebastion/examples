@@ -6,8 +6,11 @@ Writes ``index.html`` and ``data.json`` with grades and finding counts only
 (D7): nothing finding-level, no paths, rule names or secret values. Rows the
 owner holds for private notification (D8) show no grades. Usage:
 
-    python scripts/m063/compile_table.py --evidence m063-out/evidence.jsonl \\
-        --csv-dir m063-out/csv --out m063-site [--hold 12,40]
+    python compile_table.py --environment staging --evidence PRIVATE/evidence.jsonl \\
+        --csv-dir PRIVATE/csv --out PRIVATE/site --hold HELD_RANKS
+
+Keep the evidence, reports and diagnostics private. Publish only index.html
+and data.json after checking that all withheld ranks are marked Under review.
 """
 
 from __future__ import annotations
@@ -19,8 +22,7 @@ import json
 from datetime import datetime, timezone
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parents[2]
-PROJECTS = ROOT / "docs" / "M063" / "projects.csv"
+PROJECTS = Path(__file__).with_name("projects.csv")
 CATEGORIES = (("secrets", "Secrets"), ("sast", "SAST"), ("iac", "Infrastructure"),
               ("dependency", "Dependency health"), ("license", "License exposure"),
               ("remediation", "Remediation"))
@@ -86,6 +88,8 @@ def report_diagnostics(path: Path) -> dict:
 # Both are allowlisted again here, so nothing else reaches the public page.
 SCAN_COMPONENTS = frozenset({"gitleaks", "semgrep", "kics", "grype", "php-vuln"})
 SCAN_CODES = {"timeout": "ran past its time limit",
+              "scan_timeout": "ran past its time limit",
+              "probe_timeout": "did not start in time",
               "execution_failed": "stopped before finishing"}
 SCAN_OTHER_CODES = frozenset({"not_installed", "output_missing", "invalid_output", "scope_unresolved"})
 
@@ -110,7 +114,9 @@ def _reason(refusal: dict) -> str:
         detail = detail.get("detail", detail)
         if isinstance(detail, dict):
             detail = detail.get("message") or detail.get("code")
-    return str(detail or f"{step} refused")[:200]
+    if detail in ("no applied scan available", "report capacity limit reached"):
+        return detail
+    return "report unavailable"
 
 
 def compile_rows(projects: Path, evidence: Path, csv_dir: Path, hold: set[int]) -> list[dict]:
@@ -159,8 +165,8 @@ def _grade(entry: dict | None) -> str:
 
 
 def render_html(rows: list[dict], *, environment: str, scanner: str, snapshot: str,
-                generated: str) -> str:
-    rubrics = sorted({row["rubric"] for row in rows if row.get("rubric")}) or ["project-security-v2"]
+                generated: str, count: int) -> str:
+    rubrics = sorted({row["rubric"] for row in rows if row.get("rubric")})
     head = "".join(f'<th scope="col">{html.escape(label)}</th>' for _key, label in CATEGORIES)
     body = []
     for row in rows:
@@ -178,8 +184,10 @@ def render_html(rows: list[dict], *, environment: str, scanner: str, snapshot: s
             cells.append(f'<td data-label="Overall">{_grade(overall)}{label}</td>')
             for key, name in CATEGORIES:
                 entry = row["categories"].get(key, {})
-                count = entry.get("count")
-                count_text = f'<span class="count">{count} findings</span>' if count is not None else ""
+                n = entry.get("count")
+                unit = "response" if key == "remediation" else "finding"
+                count_text = (f'<span class="count">{n} {unit}{"s" if n != 1 else ""}</span>'
+                              if n is not None and entry.get("grade") else "")
                 cells.append(f'<td data-label="{html.escape(name)}">{_grade(entry)} {count_text}</td>')
             commit = html.escape((row.get("commit") or "")[:12])
             when = html.escape((row.get("scanned_at") or "")[:10])
@@ -187,14 +195,16 @@ def render_html(rows: list[dict], *, environment: str, scanner: str, snapshot: s
         else:
             message = _status_text(row)
             cells.append(f'<td data-label="Overall" colspan="{len(CATEGORIES) + 2}">{html.escape(message)}</td>')
-        body.append("<tr>" + "".join(cells) + "</tr>")
-    assessed = sum(row["status"] == "assessed" for row in rows)
+        body.append(f'<tr id="rank-{row["rank"]}">' + "".join(cells) + "</tr>")
+    grades = [row["overall"]["grade"] for row in rows if row["status"] == "assessed" and row["overall"]["grade"]]
+    held = sum(row["status"] == "held" for row in rows)
+    distribution = " · ".join(f"{grade}: {grades.count(grade)}" for grade in "ABCDF")
     return f"""<!doctype html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Security grades for the 100 most-starred GitHub projects</title>
+<title>Top {count} GitHub projects · SourceBastion security grades</title>
 <style>
 :root {{ color-scheme: light dark; --bg:#ffffff; --text:#1b1f23; --muted:#57606a; --line:#d0d7de; --accent:#0b5d3b; }}
 @media (prefers-color-scheme: dark) {{ :root {{ --bg:#0d1117; --text:#e6edf3; --muted:#9da7b3; --line:#30363d; --accent:#56d364; }} }}
@@ -204,6 +214,9 @@ a {{ color:var(--accent); }}
 table {{ width:100%; border-collapse:collapse; font-size:14px; }}
 th, td {{ border-bottom:1px solid var(--line); padding:8px; text-align:left; vertical-align:top; }}
 thead th {{ position:sticky; top:0; background:var(--bg); }}
+tr {{ scroll-margin-top:5rem; }}
+th[scope=row] {{ overflow-wrap:anywhere; }}
+tr:target {{ outline:2px solid var(--accent); }}
 .muted, .count {{ color:var(--muted); }}
 .count {{ display:block; font-size:12px; }}
 .tag {{ font-size:12px; border:1px solid var(--muted); padding:0 4px; border-radius:3px; }}
@@ -218,25 +231,26 @@ thead th {{ position:sticky; top:0; background:var(--bg); }}
 </head>
 <body>
 <main>
-<h1>Security grades for the 100 most-starred GitHub projects</h1>
-<p>SourceBastion scanned each project's default branch and graded it with rubric
-{html.escape(", ".join(rubrics))}. Each row shows the overall grade and, for every rubric
-category, its grade and finding count. {assessed} of {len(rows)} projects are assessed.</p>
+<h1>Security grades for the top {count} GitHub projects</h1>
+<p>Regraded {html.escape(generated)} using the latest retained scans. The scan date and commit identify the code assessed, which may differ from today’s default branch.</p>
+<p><strong>{len(grades)} overall grades published</strong> · {held} under review · {len(rows)-held-len(grades)} without an overall grade</p>
+<p>Published grades: {distribution}</p>
+<p><a href="#methodology">How grading works</a> · <a href="data.json">Results (JSON)</a> · <a href="projects.csv">Project list (CSV)</a></p>
 <table>
-<caption class="muted">Project list frozen at {html.escape(snapshot)} (GitHub search by stars, forks excluded).</caption>
+<caption class="muted">Ranked by GitHub stars, excluding forks. Ranks 1–100 were selected on November 11 and 101–200 on December 11, 2026. These ranks are fixed, not a live leaderboard.</caption>
 <thead><tr><th scope="col">Rank</th><th scope="col">Project</th><th scope="col">Overall</th>{head}<th scope="col">Scanned</th></tr></thead>
 <tbody>
 {chr(10).join(body)}
 </tbody>
 </table>
-<h2>Methodology</h2>
+<h2 id="methodology">Methodology</h2>
 <ul>
-<li>Rubric: {html.escape(", ".join(rubrics))}. Grades are computed by stock SourceBastion; nothing was adjusted by hand, and no finding was manually reviewed.</li>
-<li>Scanner: <code>{html.escape(scanner)}</code>, run on a shallow clone of each default branch and uploaded through SourceBastion's customer-CI API (no webhooks, no access to the projects' repositories).</li>
-<li>Most grades are <strong>Provisional</strong>: License exposure is not assessed without an intended-use policy. Remediation is graded by the stock rubric from the project's SourceBastion history.</li>
-<li>Stock product limits apply. A project a limit stops is shown as "Not assessed" with the product's reason.</li>
-<li>A project this run could not clone, scan or upload is shown as "Failed", naming the scanner that stopped when the scan recorded one. These are mostly very large repositories. Most were retried with a 30-minute limit for each scanner, and some also with one scanner at a time.</li>
-<li>Counts are unique actionable findings per category. No finding detail is published.</li>
+<li>SourceBastion generated the grades with <code>{html.escape(", ".join(rubrics))}</code>. This update reuses existing scan evidence; it did not rescan repositories. These automated grades are not a manual security audit.</li>
+<li>Overall grades use the unrounded weighted score: A ≥95, B ≥80, C ≥65, D ≥40, F below 40. Serious findings can cap the letter grade. Category grades use separate thresholds.</li>
+<li>Dependency urgency uses CVSS impact and dated EPSS likelihood. Unknown urgency gives no credit or penalty. Aging can raise exposure without shortening the original response window. An overdue High CVE caps the overall grade at F.</li>
+<li><strong>Provisional</strong> means some categories could not be assessed. License exposure needs an intended-use policy. Remediation counts scored responses from the observed SourceBastion history, not a project’s entire maintenance history.</li>
+<li><strong>Not assessed</strong> means the evidence did not support a grade or a report limit was reached. A missing grade is not a passing score. <strong>Under review</strong> means the results are withheld.</li>
+<li>Only aggregate grades and counts are shown. Counts are scored items, not every scanner observation. CI-attested means the upload supplied coverage information.</li>
 <li>Source environment: {html.escape(environment)}. Generated {html.escape(generated)}.</li>
 </ul>
 </main>
@@ -281,12 +295,13 @@ def main(argv=None) -> int:
     hold = {int(item) for item in args.hold.split(",") if item.strip()}
     rows = compile_rows(args.projects, args.evidence, args.csv_dir, hold)
     with args.projects.open(newline="", encoding="utf-8") as handle:
-        snapshot = next(csv.DictReader(handle))["snapshot_utc"]
+        snapshots = sorted({row["snapshot_utc"] for row in csv.DictReader(handle)})
+    snapshot = " and ".join(snapshots)
     generated = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
     args.out.mkdir(parents=True, exist_ok=True)
     (args.out / "index.html").write_text(render_html(
         rows, environment=args.environment, scanner=args.scanner, snapshot=snapshot,
-        generated=generated), encoding="utf-8")
+        generated=generated, count=len(rows)), encoding="utf-8")
     public = [{key: value for key, value in row.items() if key != "reason" or row["status"] in ("not_assessed", "failed")}
               for row in rows]
     (args.out / "summary.md").write_text(render_markdown(rows), encoding="utf-8")

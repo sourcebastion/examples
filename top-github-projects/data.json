@@ -1,7 +1,7 @@
 {
- "snapshot_utc": "2026-11-11T00:11:12Z",
+ "snapshot_utc": "2026-11-11T00:11:12Z and 2026-12-11T01:43:46Z and 2026-12-11T12:08:03Z",
  "environment": "staging",
- "generated": "2026-11-18 00:49 UTC",
+ "generated": "2026-12-14 21:23 UTC",
  "rows": [
   {
    "rank": 1,
@@ -9,13 +9,11 @@
    "url": "https://github.com/codecrafters-io/build-your-own-x",
    "stars": 561616,
    "status": "assessed",
-   "commit": "ebae1430d28d52dbe12e189ffc7507e08d8c62ca",
-   "ci_attested": true,
-   "component_timeouts": {
-    "gitleaks": 600
-   },
-   "scanned_at": "2026-11-17T10:27:06.331483+00:00",
-   "rubric": "project-security-v2",
+   "commit": "94e4be4102452119008fe47199f3cb915abe0c50",
+   "ci_attested": false,
+   "component_timeouts": {},
+   "scanned_at": "2026-12-05T04:43:04.488679+00:00",
+   "rubric": "project-security-v3",
    "overall": {
     "grade": "A",
     "score": "100",
@@ -62,12 +60,10 @@
    "stars": 534869,
    "status": "assessed",
    "commit": "bc98e517ddca672f55f9857d714fc3ea3c3540b2",
-   "ci_attested": true,
-   "component_timeouts": {
-    "gitleaks": 600
-   },
-   "scanned_at": "2026-11-17T10:27:45.294827+00:00",
-   "rubric": "project-security-v2",
+   "ci_attested": false,
+   "component_timeouts": {},
+   "scanned_at": "2026-12-05T04:43:07.006920+00:00",
+   "rubric": "project-security-v3",
    "overall": {
     "grade": "A",
     "score": "100",
@@ -113,24 +109,22 @@
    "url": "https://github.com/public-apis/public-apis",
    "stars": 497934,
    "status": "assessed",
-   "commit": "d6dab92da95c003e82e5b32c623bd2ad9d6a017f",
-   "ci_attested": true,
-   "component_timeouts": {
-    "gitleaks": 600
-   },
-   "scanned_at": "2026-11-17T10:28:24.564619+00:00",
-   "rubric": "project-security-v2",
+   "commit": "3ddc3b0d5c2fea2b2ad583030ad12454f84ca15a",
+   "ci_attested": false,
+   "component_timeouts": {},
+   "scanned_at": "2026-12-05T04:46:04.259530+00:00",
+   "rubric": "project-security-v3",
    "overall": {
-    "grade": "D",
-    "score": "83.22401480337118499095176409",
+    "grade": "C",
+    "score": "81.92493584032626712487098285",
     "count": null,
     "provisional": true
    },
    "categories": {
     "dependency": {
      "grade": "F",
-     "score": "25.50806661517033245928293840087040155665",
-     "count": 16
+     "score": "33.21850940122350171826618567792250892826",
+     "count": 15
     },
     "iac": {
      "grade": "A",
@@ -140,11 +134,11 @@
     "license": {
      "grade": null,
      "score": null,
-     "count": 0
+     "count": 5
     },
     "remediation": {
-     "grade": "A",
-     "score": "100",
+     "grade": null,
+     "score": null,
      "count": 0
     },
     "sast": {
@@ -179,13 +173,11 @@
    "url": "https://github.com/EbookFoundation/free-programming-books",
    "stars": 401460,
    "status": "assessed",
-   "commit": "10e33dd516cc53864e6bece7e6bd51f2a035d06c",
-   "ci_attested": true,
-   "component_timeouts": {
-    "gitleaks": 600
-   },
-   "scanned_at": "2026-11-17T10:36:50.599832+00:00",
-   "rubric": "project-security-v2",
+   "commit": "1f0f0d2e34a634cf1051e72a8667ddb8c9b484ef",
+   "ci_attested": false,
+   "component_timeouts": {},
+   "scanned_at": "2026-12-05T04:46:08.656093+00:00",
+   "rubric": "project-security-v3",
    "overall": {
     "grade": "A",
     "score": "99.59175170953613698363378599",
@@ -230,8 +222,7 @@
    "repository": "openclaw/openclaw",
    "url": "https://github.com/openclaw/openclaw",
    "stars": 394302,
-   "status": "failed",
-   "reason": "the semgrep scanner ran past its time limit"
+   "status": "held"
   },
   {
    "rank": 8,
@@ -240,12 +231,10 @@
    "stars": 377586,
    "status": "assessed",
    "commit": "ae9bbd7b02d90b9866215de185217d33f39ab733",
-   "ci_attested": true,
-   "component_timeouts": {
-    "gitleaks": 600
-   },
-   "scanned_at": "2026-11-17T10:53:34.191238+00:00",
-   "rubric": "project-security-v2",
+   "ci_attested": false,
+   "component_timeouts": {},
+   "scanned_at": "2026-12-05T04:49:04.382238+00:00",
+   "rubric": "project-security-v3",
    "overall": {
     "grade": "A",
     "score": "100",
@@ -291,24 +280,22 @@
    "url": "https://github.com/nilbuild/developer-roadmap",
    "stars": 371758,
    "status": "assessed",
-   "commit": "f7ab1ae7221ca6083dcc3be8e7e5bf358c31a305",
-   "ci_attested": true,
-   "component_timeouts": {
-    "gitleaks": 600
-   },
-   "scanned_at": "2026-11-17T10:54:14.633017+00:00",
-   "rubric": "project-security-v2",
+   "commit": "2b4c613df666c96b51b25fcc9512de3f76636043",
+   "ci_attested": false,
+   "component_timeouts": {},
+   "scanned_at": "2026-12-05T10:10:05.292941+00:00",
+   "rubric": "project-security-v3",
    "overall": {
-    "grade": "A",
-    "score": "90.65157824159553891784266306",
+    "grade": "B",
+    "score": "88.85334700789627942313720997",
     "count": null,
     "provisional": true
    },
    "categories": {
     "dependency": {
      "grade": "C",
-     "score": "76.92966114599354033787332739187952974652",
-     "count": 4
+     "score": "77.19761033842466304434588105037365737958",
+     "count": 3
     },
     "iac": {
      "grade": "A",
@@ -318,11 +305,11 @@
     "license": {
      "grade": null,
      "score": null,
-     "count": 0
+     "count": 65
     },
     "remediation": {
-     "grade": "A",
-     "score": "100",
+     "grade": null,
+     "score": null,
      "count": 0
     },
     "sast": {
@@ -344,12 +331,10 @@
    "stars": 364196,
    "status": "assessed",
    "commit": "2399df2f688ba9fafe11c399cc067d7270921bb1",
-   "ci_attested": true,
-   "component_timeouts": {
-    "gitleaks": 600
-   },
-   "scanned_at": "2026-11-17T10:54:59.546527+00:00",
-   "rubric": "project-security-v2",
+   "ci_attested": false,
+   "component_timeouts": {},
+   "scanned_at": "2026-12-05T04:49:06.477496+00:00",
+   "rubric": "project-security-v3",
    "overall": {
     "grade": "A",
     "score": "100",
@@ -395,13 +380,11 @@
    "url": "https://github.com/awesome-selfhosted/awesome-selfhosted",
    "stars": 335828,
    "status": "assessed",
-   "commit": "be7e207d4db60085f0138c2298acfe539c3905fd",
-   "ci_attested": true,
-   "component_timeouts": {
-    "gitleaks": 600
-   },
-   "scanned_at": "2026-11-17T10:55:40.307974+00:00",
-   "rubric": "project-security-v2",
+   "commit": "50fec728655d326030846c8833451bd56d314535",
+   "ci_attested": false,
+   "component_timeouts": {},
+   "scanned_at": "2026-12-05T04:52:04.364069+00:00",
+   "rubric": "project-security-v3",
    "overall": {
     "grade": "A",
     "score": "100",
@@ -447,13 +430,11 @@
    "url": "https://github.com/vinta/awesome-python",
    "stars": 333852,
    "status": "assessed",
-   "commit": "4c3cb15dc695e95ae64add86b9994add8277f323",
-   "ci_attested": true,
-   "component_timeouts": {
-    "gitleaks": 600
-   },
-   "scanned_at": "2026-11-17T10:56:17.957215+00:00",
-   "rubric": "project-security-v2",
+   "commit": "79ad0e063e8ac4dba3712b22ae736fc2d61e4a5b",
+   "ci_attested": false,
+   "component_timeouts": {},
+   "scanned_at": "2026-12-05T04:52:06.477119+00:00",
+   "rubric": "project-security-v3",
    "overall": {
     "grade": "A",
     "score": "98.88888888888888888888888889",
@@ -499,24 +480,22 @@
    "url": "https://github.com/mattpocock/skills",
    "stars": 320883,
    "status": "assessed",
-   "commit": "5863806dd4e15c63174bee4e7515a4256792ecfa",
-   "ci_attested": true,
-   "component_timeouts": {
-    "gitleaks": 600
-   },
-   "scanned_at": "2026-11-17T10:56:57.132001+00:00",
-   "rubric": "project-security-v2",
+   "commit": "72188b29f453b07d5759c56e303e1542cb1cea92",
+   "ci_attested": false,
+   "component_timeouts": {},
+   "scanned_at": "2026-12-05T04:56:05.725282+00:00",
+   "rubric": "project-security-v3",
    "overall": {
-    "grade": "A",
-    "score": "99.83333333333333333333333333",
+    "grade": "C",
+    "score": "88.81857603000028040478776844",
     "count": null,
     "provisional": true
    },
    "categories": {
     "dependency": {
-     "grade": "A",
-     "score": "100",
-     "count": 0
+     "grade": "F",
+     "score": "58.81966011250105151795413165634361882280",
+     "count": 5
     },
     "iac": {
      "grade": "A",
@@ -526,11 +505,11 @@
     "license": {
      "grade": null,
      "score": null,
-     "count": 0
+     "count": 114
     },
     "remediation": {
-     "grade": "A",
-     "score": "100",
+     "grade": null,
+     "score": null,
      "count": 0
     },
     "sast": {
@@ -565,13 +544,11 @@
    "url": "https://github.com/practical-tutorials/project-based-learning",
    "stars": 289492,
    "status": "assessed",
-   "commit": "f99ea242247b9b6df9bd277f832fa5a8f1da28e1",
-   "ci_attested": true,
-   "component_timeouts": {
-    "gitleaks": 600
-   },
-   "scanned_at": "2026-11-17T10:59:57.106683+00:00",
-   "rubric": "project-security-v2",
+   "commit": "d5481a6234a87c328beea13df74b486cdf13ac88",
+   "ci_attested": false,
+   "component_timeouts": {},
+   "scanned_at": "2026-12-05T04:56:09.461097+00:00",
+   "rubric": "project-security-v3",
    "overall": {
     "grade": "A",
     "score": "100",
@@ -625,23 +602,21 @@
    "stars": 277234,
    "status": "assessed",
    "commit": "f5e35f48d769bf92ed885888bfe911d3e5b5a63d",
-   "ci_attested": true,
-   "component_timeouts": {
-    "gitleaks": 600
-   },
-   "scanned_at": "2026-11-17T11:04:46.522874+00:00",
-   "rubric": "project-security-v2",
+   "ci_attested": false,
+   "component_timeouts": {},
+   "scanned_at": "2026-12-05T05:00:04.557440+00:00",
+   "rubric": "project-security-v3",
    "overall": {
-    "grade": "D",
-    "score": "88.72621093165136060143834526",
+    "grade": "A",
+    "score": "97.77777777777777777777777778",
     "count": null,
     "provisional": true
    },
    "categories": {
     "dependency": {
-     "grade": "F",
-     "score": "59.26794919243112270647255365849412763306",
-     "count": 3
+     "grade": "A",
+     "score": "100",
+     "count": 0
     },
     "iac": {
      "grade": "A",
@@ -651,7 +626,7 @@
     "license": {
      "grade": null,
      "score": null,
-     "count": 0
+     "count": 2
     },
     "remediation": {
      "grade": "A",
@@ -684,12 +659,10 @@
    "stars": 257452,
    "status": "assessed",
    "commit": "7d37069a361d3fd9f214480755f7969744e866fa",
-   "ci_attested": true,
-   "component_timeouts": {
-    "gitleaks": 600
-   },
-   "scanned_at": "2026-11-17T11:14:43.179719+00:00",
-   "rubric": "project-security-v2",
+   "ci_attested": false,
+   "component_timeouts": {},
+   "scanned_at": "2026-12-05T04:59:04.507970+00:00",
+   "rubric": "project-security-v3",
    "overall": {
     "grade": "A",
     "score": "100",
@@ -734,8 +707,7 @@
    "repository": "torvalds/linux",
    "url": "https://github.com/torvalds/linux",
    "stars": 255184,
-   "status": "failed",
-   "reason": "the semgrep scanner ran past its time limit"
+   "status": "held"
   },
   {
    "rank": 22,
@@ -751,12 +723,10 @@
    "stars": 231860,
    "status": "assessed",
    "commit": "2c606141936f1eeef17fa3043a72095b4765b9c2",
-   "ci_attested": true,
-   "component_timeouts": {
-    "gitleaks": 600
-   },
-   "scanned_at": "2026-11-17T11:35:04.067612+00:00",
-   "rubric": "project-security-v2",
+   "ci_attested": false,
+   "component_timeouts": {},
+   "scanned_at": "2026-12-05T05:02:04.831832+00:00",
+   "rubric": "project-security-v3",
    "overall": {
     "grade": "A",
     "score": "100",
@@ -803,23 +773,21 @@
    "stars": 225998,
    "status": "assessed",
    "commit": "30507bbe41397065728167fb09aa820f9fce8dc7",
-   "ci_attested": true,
-   "component_timeouts": {
-    "gitleaks": 600
-   },
-   "scanned_at": "2026-11-17T11:35:43.599097+00:00",
-   "rubric": "project-security-v2",
+   "ci_attested": false,
+   "component_timeouts": {},
+   "scanned_at": "2026-12-05T05:04:04.747158+00:00",
+   "rubric": "project-security-v3",
    "overall": {
-    "grade": "D",
-    "score": "66.37812206716144002030007474",
+    "grade": "B",
+    "score": "88.60034428938366224252229697",
     "count": null,
     "provisional": true
    },
    "categories": {
     "dependency": {
-     "grade": "F",
-     "score": "0",
-     "count": 87
+     "grade": "A",
+     "score": "100",
+     "count": 0
     },
     "iac": {
      "grade": "B",
@@ -839,7 +807,7 @@
     "sast": {
      "grade": "D",
      "score": "62.93165858211231512459160207610565071098",
-     "count": 620
+     "count": 614
     },
     "secrets": {
      "grade": "A",
@@ -869,12 +837,10 @@
    "stars": 211083,
    "status": "assessed",
    "commit": "8f8272b1d378d31494240aa1d667aa6b045c6552",
-   "ci_attested": true,
-   "component_timeouts": {
-    "gitleaks": 600
-   },
-   "scanned_at": "2026-11-17T11:43:29.220820+00:00",
-   "rubric": "project-security-v2",
+   "ci_attested": false,
+   "component_timeouts": {},
+   "scanned_at": "2026-12-05T05:05:04.306365+00:00",
+   "rubric": "project-security-v3",
    "overall": {
     "grade": "A",
     "score": "100",
@@ -928,12 +894,10 @@
    "stars": 207767,
    "status": "assessed",
    "commit": "9c7c54110705760267b07b6e6a6d406d1172a1bf",
-   "ci_attested": true,
-   "component_timeouts": {
-    "gitleaks": 600
-   },
-   "scanned_at": "2026-11-17T11:58:45.413240+00:00",
-   "rubric": "project-security-v2",
+   "ci_attested": false,
+   "component_timeouts": {},
+   "scanned_at": "2026-12-05T05:07:04.528057+00:00",
+   "rubric": "project-security-v3",
    "overall": {
     "grade": "A",
     "score": "100",
@@ -1008,23 +972,21 @@
    "stars": 196727,
    "status": "assessed",
    "commit": "85293e3e2b88f4d2ce330d956b139cf628aa1e82",
-   "ci_attested": true,
-   "component_timeouts": {
-    "gitleaks": 600
-   },
-   "scanned_at": "2026-11-17T12:16:17.568238+00:00",
-   "rubric": "project-security-v2",
+   "ci_attested": false,
+   "component_timeouts": {},
+   "scanned_at": "2026-12-05T05:09:13.433559+00:00",
+   "rubric": "project-security-v3",
    "overall": {
-    "grade": "A",
-    "score": "98.72222222222222222222222222",
+    "grade": "C",
+    "score": "74.85120960866558618426468656",
     "count": null,
     "provisional": true
    },
    "categories": {
     "dependency": {
-     "grade": "A",
-     "score": "100",
-     "count": 0
+     "grade": "F",
+     "score": "11.44203603249594819099257457988347575720",
+     "count": 28
     },
     "iac": {
      "grade": "A",
@@ -1034,11 +996,11 @@
     "license": {
      "grade": null,
      "score": null,
-     "count": 0
+     "count": 635
     },
     "remediation": {
-     "grade": "A",
-     "score": "100",
+     "grade": null,
+     "score": null,
      "count": 0
     },
     "sast": {
@@ -1080,16 +1042,14 @@
    "url": "https://github.com/avelino/awesome-go",
    "stars": 193172,
    "status": "assessed",
-   "commit": "c10db2c29a78274c50cd8df31bfc7a27d0d2e996",
-   "ci_attested": true,
-   "component_timeouts": {
-    "gitleaks": 600
-   },
-   "scanned_at": "2026-11-17T12:31:29.906687+00:00",
-   "rubric": "project-security-v2",
+   "commit": "34db070f3f30509fcc130059720daf8e405b7069",
+   "ci_attested": false,
+   "component_timeouts": {},
+   "scanned_at": "2026-12-05T05:43:04.428919+00:00",
+   "rubric": "project-security-v3",
    "overall": {
     "grade": "A",
-    "score": "95.41877152709148827797621127",
+    "score": "95.28595479208968317066103759",
     "count": null,
     "provisional": true
    },
@@ -1107,7 +1067,7 @@
     "license": {
      "grade": null,
      "score": null,
-     "count": 0
+     "count": 14
     },
     "remediation": {
      "grade": "A",
@@ -1116,8 +1076,8 @@
     },
     "sast": {
      "grade": "C",
-     "score": "79.38447187191169725089295072012961487428",
-     "count": 17
+     "score": "78.78679656440357426797466913685452882147",
+     "count": 18
     },
     "secrets": {
      "grade": "A",
@@ -1132,16 +1092,14 @@
    "url": "https://github.com/anthropics/skills",
    "stars": 192289,
    "status": "assessed",
-   "commit": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
-   "ci_attested": true,
-   "component_timeouts": {
-    "gitleaks": 600
-   },
-   "scanned_at": "2026-11-17T12:32:19.417108+00:00",
-   "rubric": "project-security-v2",
+   "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+   "ci_attested": false,
+   "component_timeouts": {},
+   "scanned_at": "2026-12-05T05:43:07.166236+00:00",
+   "rubric": "project-security-v3",
    "overall": {
     "grade": "B",
-    "score": "85.2262923067437747566273288",
+    "score": "85.2794971889668976284921234",
     "count": null,
     "provisional": true
    },
@@ -1159,7 +1117,7 @@
     "license": {
      "grade": null,
      "score": null,
-     "count": 0
+     "count": 6
     },
     "remediation": {
      "grade": "A",
@@ -1168,8 +1126,8 @@
     },
     "sast": {
      "grade": "F",
-     "score": "33.51831538034698640482297957868142329505",
-     "count": 122
+     "score": "33.75773735035103932821455531524074503599",
+     "count": 121
     },
     "secrets": {
      "grade": "A",
@@ -1191,16 +1149,14 @@
    "url": "https://github.com/DietrichGebert/ponytail",
    "stars": 188384,
    "status": "assessed",
-   "commit": "96608e078b2d5ea607c5c3b8b5a54d1c1fba6846",
-   "ci_attested": true,
-   "component_timeouts": {
-    "gitleaks": 600
-   },
-   "scanned_at": "2026-11-17T12:34:31.035717+00:00",
-   "rubric": "project-security-v2",
+   "commit": "ebd8654c2c627f721eb8f9c0d1bd4090a29f9e10",
+   "ci_attested": false,
+   "component_timeouts": {},
+   "scanned_at": "2026-12-05T05:46:04.429047+00:00",
+   "rubric": "project-security-v3",
    "overall": {
-    "grade": "A",
-    "score": "90.25003956956430882177067966",
+    "grade": "B",
+    "score": "90.18693237074683682803995252",
     "count": null,
     "provisional": true
    },
@@ -1227,8 +1183,8 @@
     },
     "sast": {
      "grade": "F",
-     "score": "56.12517806303938969796805846291845219562",
-     "count": 77
+     "score": "55.84119566836076572617978636520373017912",
+     "count": 78
     },
     "secrets": {
      "grade": "A",
@@ -1243,13 +1199,11 @@
    "url": "https://github.com/521xueweihan/HelloGitHub",
    "stars": 188021,
    "status": "assessed",
-   "commit": "d65699c2892f3ad7516398a3fbd3855913f9d17d",
-   "ci_attested": true,
-   "component_timeouts": {
-    "gitleaks": 600
-   },
-   "scanned_at": "2026-11-17T12:35:36.438160+00:00",
-   "rubric": "project-security-v2",
+   "commit": "10518f58df8ff9af85faab422975f7e124e310d9",
+   "ci_attested": false,
+   "component_timeouts": {},
+   "scanned_at": "2026-12-05T05:46:06.955684+00:00",
+   "rubric": "project-security-v3",
    "overall": {
     "grade": "A",
     "score": "98.88888888888888888888888889",
@@ -1270,7 +1224,7 @@
     "license": {
      "grade": null,
      "score": null,
-     "count": 0
+     "count": 1
     },
     "remediation": {
      "grade": "A",
@@ -1294,60 +1248,14 @@
    "repository": "Significant-Gravitas/AutoGPT",
    "url": "https://github.com/Significant-Gravitas/AutoGPT",
    "stars": 187983,
-   "status": "assessed",
-   "commit": "657153887ea25aca92014ee713f9ceb344378e74",
-   "ci_attested": true,
-   "component_timeouts": {
-    "gitleaks": 600
-   },
-   "scanned_at": "2026-11-17T12:36:43.758784+00:00",
-   "rubric": "project-security-v2",
-   "overall": {
-    "grade": "F",
-    "score": "38.88888888888888888888888889",
-    "count": null,
-    "provisional": true
-   },
-   "categories": {
-    "dependency": {
-     "grade": "F",
-     "score": "0",
-     "count": 550
-    },
-    "iac": {
-     "grade": "F",
-     "score": "0",
-     "count": 223
-    },
-    "license": {
-     "grade": null,
-     "score": null,
-     "count": 0
-    },
-    "remediation": {
-     "grade": "A",
-     "score": "100",
-     "count": 0
-    },
-    "sast": {
-     "grade": "F",
-     "score": "0",
-     "count": 2049
-    },
-    "secrets": {
-     "grade": "A",
-     "score": "100",
-     "count": 0
-    }
-   }
+   "status": "held"
   },
   {
    "rank": 44,
    "repository": "jackfrued/Python-100-Days",
    "url": "https://github.com/jackfrued/Python-100-Days",
    "stars": 187791,
-   "status": "failed",
-   "reason": "Store unavailable: findings store rejected the scan"
+   "status": "held"
   },
   {
    "rank": 45,
@@ -1370,12 +1278,10 @@
    "stars": 184846,
    "status": "assessed",
    "commit": "7a83c851af26c422893219d41c53f607a2f1bfe0",
-   "ci_attested": true,
-   "component_timeouts": {
-    "gitleaks": 600
-   },
-   "scanned_at": "2026-11-17T12:44:59.661329+00:00",
-   "rubric": "project-security-v2",
+   "ci_attested": false,
+   "component_timeouts": {},
+   "scanned_at": "2026-12-05T05:50:04.715061+00:00",
+   "rubric": "project-security-v3",
    "overall": {
     "grade": "A",
     "score": "100",
@@ -1435,13 +1341,11 @@
    "url": "https://github.com/github/gitignore",
    "stars": 176465,
    "status": "assessed",
-   "commit": "b71db924d35085e481ad7c7ad8a7435b8d8b3016",
-   "ci_attested": true,
-   "component_timeouts": {
-    "gitleaks": 600
-   },
-   "scanned_at": "2026-11-17T12:49:49.171998+00:00",
-   "rubric": "project-security-v2",
+   "commit": "34e7fdd2349595fbbdfa2fb4958a1bd2fb0d9303",
+   "ci_attested": false,
+   "component_timeouts": {},
+   "scanned_at": "2026-12-05T05:50:06.930330+00:00",
+   "rubric": "project-security-v3",
    "overall": {
     "grade": "A",
     "score": "100",
@@ -1487,24 +1391,22 @@
    "url": "https://github.com/twbs/bootstrap",
    "stars": 175038,
    "status": "assessed",
-   "commit": "da71a1044296e82b047419f16a90ee0d6aa23886",
-   "ci_attested": true,
-   "component_timeouts": {
-    "gitleaks": 600
-   },
-   "scanned_at": "2026-11-17T12:50:28.124380+00:00",
-   "rubric": "project-security-v2",
+   "commit": "36e9d48b0acabf91ed1415e9c669631b8d3e428c",
+   "ci_attested": false,
+   "component_timeouts": {},
+   "scanned_at": "2026-12-05T05:54:20.162925+00:00",
+   "rubric": "project-security-v3",
    "overall": {
-    "grade": "A",
-    "score": "95.41877152709148827797621127",
+    "grade": "B",
+    "score": "86.90229970899306022228603172",
     "count": null,
     "provisional": true
    },
    "categories": {
     "dependency": {
-     "grade": "A",
-     "score": "100",
-     "count": 0
+     "grade": "C",
+     "score": "71.49915203681227858267966824128489515338",
+     "count": 5
     },
     "iac": {
      "grade": "A",
@@ -1514,11 +1416,11 @@
     "license": {
      "grade": null,
      "score": null,
-     "count": 0
+     "count": 1252
     },
     "remediation": {
-     "grade": "A",
-     "score": "100",
+     "grade": null,
+     "score": null,
      "count": 0
     },
     "sast": {
@@ -1546,13 +1448,11 @@
    "url": "https://github.com/msitarzewski/agency-agents",
    "stars": 167666,
    "status": "assessed",
-   "commit": "8ae6164602c95ca78828b148b9052460ee426885",
-   "ci_attested": true,
-   "component_timeouts": {
-    "gitleaks": 600
-   },
-   "scanned_at": "2026-11-17T12:53:41.224585+00:00",
-   "rubric": "project-security-v2",
+   "commit": "dca2ec4dfad654e7e0b355786aa79566ecdeb7d1",
+   "ci_attested": false,
+   "component_timeouts": {},
+   "scanned_at": "2026-12-05T05:53:04.830951+00:00",
+   "rubric": "project-security-v3",
    "overall": {
     "grade": "A",
     "score": "100.000000000000000000000000",
@@ -1599,15 +1499,13 @@
    "stars": 165288,
    "status": "assessed",
    "commit": "82a973c04367123ae98bd9abdf80d9eda9b910e2",
-   "ci_attested": true,
-   "component_timeouts": {
-    "gitleaks": 600
-   },
-   "scanned_at": "2026-11-17T12:54:21.182789+00:00",
-   "rubric": "project-security-v2",
+   "ci_attested": false,
+   "component_timeouts": {},
+   "scanned_at": "2026-12-05T06:45:05.673388+00:00",
+   "rubric": "project-security-v3",
    "overall": {
-    "grade": "D",
-    "score": "66.15262391966506158343231877",
+    "grade": "F",
+    "score": "49.4859572529983949167656521",
     "count": null,
     "provisional": true
    },
@@ -1615,7 +1513,7 @@
     "dependency": {
      "grade": "F",
      "score": "0",
-     "count": 274
+     "count": 255
     },
     "iac": {
      "grade": "A",
@@ -1625,12 +1523,12 @@
     "license": {
      "grade": null,
      "score": null,
-     "count": 0
+     "count": 69
     },
     "remediation": {
-     "grade": "A",
-     "score": "100",
-     "count": 0
+     "grade": "F",
+     "score": "0",
+     "count": 5
     },
     "sast": {
      "grade": "F",
@@ -1651,12 +1549,10 @@
    "stars": 162735,
    "status": "assessed",
    "commit": "6b50745d2e788add2e8f1ed29010e72659a9a074",
-   "ci_attested": true,
-   "component_timeouts": {
-    "gitleaks": 600
-   },
-   "scanned_at": "2026-11-17T12:55:08.455353+00:00",
-   "rubric": "project-security-v2",
+   "ci_attested": false,
+   "component_timeouts": {},
+   "scanned_at": "2026-12-05T05:58:04.819631+00:00",
+   "rubric": "project-security-v3",
    "overall": {
     "grade": "A",
     "score": "100",
@@ -1723,24 +1619,22 @@
    "url": "https://github.com/clash-verge-rev/clash-verge-rev",
    "stars": 157636,
    "status": "assessed",
-   "commit": "e0b6fb96d7b2afe0230c1cd2aab10d2c71c03268",
-   "ci_attested": true,
-   "component_timeouts": {
-    "gitleaks": 600
-   },
-   "scanned_at": "2026-11-17T13:05:58.565594+00:00",
-   "rubric": "project-security-v2",
+   "commit": "b3669671a72e2eee92fb9c01a38492de0fd3b7f7",
+   "ci_attested": false,
+   "component_timeouts": {},
+   "scanned_at": "2026-12-05T06:02:27.017412+00:00",
+   "rubric": "project-security-v3",
    "overall": {
-    "grade": "D",
-    "score": "68.2437536016504425536987134",
+    "grade": "C",
+    "score": "72.70869315765120853144829235",
     "count": null,
     "provisional": true
    },
    "categories": {
     "dependency": {
-     "grade": "F",
-     "score": "43.93420901988448537072018002595151609403",
-     "count": 10
+     "grade": "B",
+     "score": "85",
+     "count": 1
     },
     "iac": {
      "grade": "F",
@@ -1750,17 +1644,17 @@
     "license": {
      "grade": null,
      "score": null,
-     "count": 0
+     "count": 1801
     },
     "remediation": {
-     "grade": "A",
-     "score": "100",
+     "grade": null,
+     "score": null,
      "count": 0
     },
     "sast": {
      "grade": "F",
-     "score": "50.75571099101947639126894292541187759150",
-     "count": 97
+     "score": "50.25062814466900226327600894993969974108",
+     "count": 99
     },
     "secrets": {
      "grade": "A",
@@ -1782,15 +1676,13 @@
    "url": "https://github.com/anthropics/claude-code",
    "stars": 155210,
    "status": "assessed",
-   "commit": "e2c963a886e345ca22d5e882ff8a63e3192529d0",
-   "ci_attested": true,
-   "component_timeouts": {
-    "gitleaks": 600
-   },
-   "scanned_at": "2026-11-17T13:10:24.657838+00:00",
-   "rubric": "project-security-v2",
+   "commit": "318221e6e5690e083d52afca7f3f08708e1973d1",
+   "ci_attested": false,
+   "component_timeouts": {},
+   "scanned_at": "2026-12-05T06:07:04.123562+00:00",
+   "rubric": "project-security-v3",
    "overall": {
-    "grade": "A",
+    "grade": "B",
     "score": "91.35843388104959914583665166",
     "count": null,
     "provisional": true
@@ -1798,8 +1690,8 @@
    "categories": {
     "dependency": {
      "grade": "A",
-     "score": "91.33974596215561353236276829247063816528",
-     "count": 3
+     "score": "100",
+     "count": 0
     },
     "iac": {
      "grade": "C",
@@ -1817,9 +1709,9 @@
      "count": 0
     },
     "sast": {
-     "grade": "A",
-     "score": "91.33974596215561353236276829247063816528",
-     "count": 3
+     "grade": "B",
+     "score": "82.67949192431122706472553658494127633058",
+     "count": 12
     },
     "secrets": {
      "grade": "A",
@@ -1834,13 +1726,11 @@
    "url": "https://github.com/Genymobile/scrcpy",
    "stars": 154514,
    "status": "assessed",
-   "commit": "a60891aea193d92e7e5c3942700eca63f9d19a5f",
-   "ci_attested": true,
-   "component_timeouts": {
-    "gitleaks": 600
-   },
-   "scanned_at": "2026-11-17T13:11:22.543058+00:00",
-   "rubric": "project-security-v2",
+   "commit": "c939183a7cdca4599cee337e60bc0e147b6c9828",
+   "ci_attested": false,
+   "component_timeouts": {},
+   "scanned_at": "2026-12-05T06:10:04.257133+00:00",
+   "rubric": "project-security-v3",
    "overall": {
     "grade": "C",
     "score": "77.61111111111111111111111111",
@@ -1871,7 +1761,7 @@
     "sast": {
      "grade": "F",
      "score": "0",
-     "count": 77
+     "count": 75
     },
     "secrets": {
      "grade": "A",
@@ -1900,16 +1790,14 @@
    "url": "https://github.com/github/spec-kit",
    "stars": 149202,
    "status": "assessed",
-   "commit": "ea1a31ec88fd5277aed91010d849dd0c9ddd7513",
-   "ci_attested": true,
-   "component_timeouts": {
-    "gitleaks": 600
-   },
-   "scanned_at": "2026-11-17T13:14:41.520133+00:00",
-   "rubric": "project-security-v2",
+   "commit": "be0c8d65066b576ddf734ea7a58db0b45c0e0b0f",
+   "ci_attested": false,
+   "component_timeouts": {},
+   "scanned_at": "2026-12-05T06:14:05.750902+00:00",
+   "rubric": "project-security-v3",
    "overall": {
-    "grade": "A",
-    "score": "93.42934293564340812749758138",
+    "grade": "B",
+    "score": "92.81766487206916156993900813",
     "count": null,
     "provisional": true
    },
@@ -1927,7 +1815,7 @@
     "license": {
      "grade": null,
      "score": null,
-     "count": 0
+     "count": 51
     },
     "remediation": {
      "grade": "A",
@@ -1935,9 +1823,9 @@
      "count": 0
     },
     "sast": {
-     "grade": "C",
-     "score": "70.43204321039533657373911621141181937076",
-     "count": 10
+     "grade": "D",
+     "score": "67.67949192431122706472553658494127633060",
+     "count": 16
     },
     "secrets": {
      "grade": "A",
@@ -1953,15 +1841,13 @@
    "stars": 148012,
    "status": "assessed",
    "commit": "8ed19247bef145e3cc41b24a02dd1fe6d9b5e681",
-   "ci_attested": true,
-   "component_timeouts": {
-    "gitleaks": 600
-   },
-   "scanned_at": "2026-11-17T13:15:37.201932+00:00",
-   "rubric": "project-security-v2",
+   "ci_attested": false,
+   "component_timeouts": {},
+   "scanned_at": "2026-12-05T06:49:04.825569+00:00",
+   "rubric": "project-security-v3",
    "overall": {
     "grade": "A",
-    "score": "99.47295372330527011133351774",
+    "score": "97.90160532066849783488719694",
     "count": null,
     "provisional": true
    },
@@ -1979,7 +1865,7 @@
     "license": {
      "grade": null,
      "score": null,
-     "count": 0
+     "count": 19
     },
     "remediation": {
      "grade": "A",
@@ -1988,8 +1874,8 @@
     },
     "sast": {
      "grade": "A",
-     "score": "100",
-     "count": 0
+     "score": "92.92893218813452475599155637895150960715",
+     "count": 2
     },
     "secrets": {
      "grade": "A",
@@ -2004,16 +1890,14 @@
    "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
    "stars": 147798,
    "status": "assessed",
-   "commit": "e59ff376a41f7ca47b7541ad5c116495cbade3ee",
-   "ci_attested": true,
-   "component_timeouts": {
-    "gitleaks": 600
-   },
-   "scanned_at": "2026-11-17T13:16:17.498908+00:00",
-   "rubric": "project-security-v2",
+   "commit": "81926e821c58e2fd2072db285ff21ae68c19d01f",
+   "ci_attested": false,
+   "component_timeouts": {},
+   "scanned_at": "2026-12-05T06:49:09.098413+00:00",
+   "rubric": "project-security-v3",
    "overall": {
-    "grade": "D",
-    "score": "65.30595736002054311417089204",
+    "grade": "F",
+    "score": "47.20377748295471613357586638",
     "count": null,
     "provisional": true
    },
@@ -2021,7 +1905,7 @@
     "dependency": {
      "grade": "F",
      "score": "0",
-     "count": 33
+     "count": 36
     },
     "iac": {
      "grade": "A",
@@ -2031,17 +1915,17 @@
     "license": {
      "grade": null,
      "score": null,
-     "count": 0
+     "count": 165
     },
     "remediation": {
-     "grade": "A",
-     "score": "100",
-     "count": 0
+     "grade": "F",
+     "score": "0",
+     "count": 1
     },
     "sast": {
      "grade": "F",
-     "score": "44.62680812009244401376901419816224896283",
-     "count": 68
+     "score": "38.16699867329622260109139871074062553036",
+     "count": 70
     },
     "secrets": {
      "grade": "A",
@@ -2071,12 +1955,10 @@
    "stars": 144603,
    "status": "assessed",
    "commit": "162db92f54d717d8ebd12292e155aeef32bb4b3c",
-   "ci_attested": true,
-   "component_timeouts": {
-    "gitleaks": 600
-   },
-   "scanned_at": "2026-11-17T13:20:44.179802+00:00",
-   "rubric": "project-security-v2",
+   "ci_attested": false,
+   "component_timeouts": {},
+   "scanned_at": "2026-12-05T06:52:04.587388+00:00",
+   "rubric": "project-security-v3",
    "overall": {
     "grade": "A",
     "score": "100",
@@ -2150,13 +2032,11 @@
    "url": "https://github.com/ripienaar/free-for-dev",
    "stars": 142500,
    "status": "assessed",
-   "commit": "a4aa34bff8c6da1ff18a58f3192cd7fa8e195604",
-   "ci_attested": true,
-   "component_timeouts": {
-    "gitleaks": 600
-   },
-   "scanned_at": "2026-11-17T13:30:15.116029+00:00",
-   "rubric": "project-security-v2",
+   "commit": "3f5068305d517e82957c1c31c8d0d2bc06e9b298",
+   "ci_attested": false,
+   "component_timeouts": {},
+   "scanned_at": "2026-12-05T06:52:06.838611+00:00",
+   "rubric": "project-security-v3",
    "overall": {
     "grade": "A",
     "score": "100",
@@ -2229,8 +2109,7 @@
    "repository": "golang/go",
    "url": "https://github.com/golang/go",
    "stars": 139841,
-   "status": "failed",
-   "reason": "the semgrep scanner stopped before finishing"
+   "status": "held"
   },
   {
    "rank": 81,
@@ -2239,12 +2118,10 @@
    "stars": 136046,
    "status": "assessed",
    "commit": "5e4d13259282bc150a13dc7b1545a149aa904c9d",
-   "ci_attested": true,
-   "component_timeouts": {
-    "gitleaks": 600
-   },
-   "scanned_at": "2026-11-17T13:45:18.340390+00:00",
-   "rubric": "project-security-v2",
+   "ci_attested": false,
+   "component_timeouts": {},
+   "scanned_at": "2026-12-05T06:55:04.822881+00:00",
+   "rubric": "project-security-v3",
    "overall": {
     "grade": "A",
     "score": "100",
@@ -2311,15 +2188,13 @@
    "url": "https://github.com/krahets/hello-algo",
    "stars": 132155,
    "status": "assessed",
-   "commit": "ded7ddc63514f9055d0e61e86ae690d69d7bc11c",
-   "ci_attested": true,
-   "component_timeouts": {
-    "gitleaks": 600
-   },
-   "scanned_at": "2026-11-17T13:53:20.734631+00:00",
-   "rubric": "project-security-v2",
+   "commit": "e6bd76fb753374929829a9cfb1d330d4c85ad82e",
+   "ci_attested": false,
+   "component_timeouts": {},
+   "scanned_at": "2026-12-05T20:09:05.547457+00:00",
+   "rubric": "project-security-v3",
    "overall": {
-    "grade": "D",
+    "grade": "C",
     "score": "68.13876799301796363535309312",
     "count": null,
     "provisional": true
@@ -2338,7 +2213,7 @@
     "license": {
      "grade": null,
      "score": null,
-     "count": 0
+     "count": 2
     },
     "remediation": {
      "grade": "A",
@@ -2364,23 +2239,21 @@
    "stars": 129482,
    "status": "assessed",
    "commit": "bd756f8b2283a38560efe83cb30af38324d4e9e9",
-   "ci_attested": true,
-   "component_timeouts": {
-    "gitleaks": 600
-   },
-   "scanned_at": "2026-11-17T13:55:53.540598+00:00",
-   "rubric": "project-security-v2",
+   "ci_attested": false,
+   "component_timeouts": {},
+   "scanned_at": "2026-12-05T06:56:11.389346+00:00",
+   "rubric": "project-security-v3",
    "overall": {
-    "grade": "A",
-    "score": "94.90824922782684443712439201",
+    "grade": "C",
+    "score": "67.34704755242991672060495839",
     "count": null,
     "provisional": true
    },
    "categories": {
     "dependency": {
-     "grade": "A",
-     "score": "100",
-     "count": 0
+     "grade": "F",
+     "score": "0.46430679639138773520882989001448412954",
+     "count": 39
     },
     "iac": {
      "grade": "A",
@@ -2390,11 +2263,11 @@
     "license": {
      "grade": null,
      "score": null,
-     "count": 0
+     "count": 549
     },
     "remediation": {
-     "grade": "A",
-     "score": "100",
+     "grade": null,
+     "score": null,
      "count": 0
     },
     "sast": {
@@ -2414,8 +2287,7 @@
    "repository": "kubernetes/kubernetes",
    "url": "https://github.com/kubernetes/kubernetes",
    "stars": 128986,
-   "status": "failed",
-   "reason": "connection failed: SSLEOFError"
+   "status": "held"
   },
   {
    "rank": 88,
@@ -2444,13 +2316,11 @@
    "url": "https://github.com/VoltAgent/awesome-design-md",
    "stars": 126485,
    "status": "assessed",
-   "commit": "fcc70284932276d085f01ef9f83edde90b1258cb",
-   "ci_attested": true,
-   "component_timeouts": {
-    "gitleaks": 600
-   },
-   "scanned_at": "2026-11-17T14:13:02.479906+00:00",
-   "rubric": "project-security-v2",
+   "commit": "dd50aa80080529ed23ef8e5a908e3fbd298ce625",
+   "ci_attested": false,
+   "component_timeouts": {},
+   "scanned_at": "2026-12-05T06:58:04.165080+00:00",
+   "rubric": "project-security-v3",
    "overall": {
     "grade": "A",
     "score": "100",
@@ -2497,12 +2367,10 @@
    "stars": 125195,
    "status": "assessed",
    "commit": "440486fd08b0a0d9ad9a041a0bb234dcdf65dee2",
-   "ci_attested": true,
-   "component_timeouts": {
-    "gitleaks": 600
-   },
-   "scanned_at": "2026-11-17T14:13:45.255796+00:00",
-   "rubric": "project-security-v2",
+   "ci_attested": false,
+   "component_timeouts": {},
+   "scanned_at": "2026-12-05T07:00:04.545406+00:00",
+   "rubric": "project-security-v3",
    "overall": {
     "grade": "A",
     "score": "99.83333333333333333333333333",
@@ -2562,24 +2430,22 @@
    "url": "https://github.com/microsoft/generative-ai-for-beginners",
    "stars": 123317,
    "status": "assessed",
-   "commit": "50ec32a81cf783f37d33caf89a7910dee01b4fc2",
-   "ci_attested": true,
-   "component_timeouts": {
-    "gitleaks": 600
-   },
-   "scanned_at": "2026-11-17T14:32:14.533547+00:00",
-   "rubric": "project-security-v2",
+   "commit": "ba92d0892d41ff5b9a74d365426cca31fd79e58e",
+   "ci_attested": false,
+   "component_timeouts": {},
+   "scanned_at": "2026-12-05T21:11:08.679909+00:00",
+   "rubric": "project-security-v3",
    "overall": {
-    "grade": "A",
-    "score": "95.28595479208968317066103759",
+    "grade": "B",
+    "score": "89.92974297619308060596785812",
     "count": null,
     "provisional": true
    },
    "categories": {
     "dependency": {
      "grade": "B",
-     "score": "85.85786437626904951198311275790301921432",
-     "count": 8
+     "score": "88.81966011250105151795413165634361882280",
+     "count": 5
     },
     "iac": {
      "grade": "A",
@@ -2589,17 +2455,17 @@
     "license": {
      "grade": null,
      "score": null,
-     "count": 0
+     "count": 153
     },
     "remediation": {
-     "grade": "A",
-     "score": "100",
+     "grade": null,
+     "score": null,
      "count": 0
     },
     "sast": {
-     "grade": "A",
-     "score": "92.92893218813452475599155637895150960715",
-     "count": 2
+     "grade": "C",
+     "score": "73.41687604822300075442533631664656658038",
+     "count": 11
     },
     "secrets": {
      "grade": "A",
@@ -2641,6 +2507,2127 @@
    "repository": "browser-use/browser-use",
    "url": "https://github.com/browser-use/browser-use",
    "stars": 120600,
+   "status": "held"
+  },
+  {
+   "rank": 101,
+   "repository": "Leonxlnx/taste-skill",
+   "url": "https://github.com/Leonxlnx/taste-skill",
+   "stars": 128011,
+   "status": "assessed",
+   "commit": "952435f63acece7d2fcb4b4d3c1786c1c43603e0",
+   "ci_attested": false,
+   "component_timeouts": {},
+   "scanned_at": "2026-12-11T06:36:08.691551+00:00",
+   "rubric": "project-security-v3",
+   "overall": {
+    "grade": null,
+    "score": null,
+    "count": null,
+    "provisional": false
+   },
+   "categories": {
+    "dependency": {
+     "grade": null,
+     "score": null,
+     "count": 0
+    },
+    "iac": {
+     "grade": null,
+     "score": null,
+     "count": 0
+    },
+    "license": {
+     "grade": null,
+     "score": null,
+     "count": 0
+    },
+    "remediation": {
+     "grade": null,
+     "score": null,
+     "count": 0
+    },
+    "sast": {
+     "grade": null,
+     "score": null,
+     "count": 294
+    },
+    "secrets": {
+     "grade": null,
+     "score": null,
+     "count": 0
+    }
+   }
+  },
+  {
+   "rank": 102,
+   "repository": "JuliusBrussee/caveman",
+   "url": "https://github.com/JuliusBrussee/caveman",
+   "stars": 126055,
+   "status": "held"
+  },
+  {
+   "rank": 103,
+   "repository": "debpalash/VoiceStudio",
+   "url": "https://github.com/debpalash/VoiceStudio",
+   "stars": 125687,
+   "status": "held"
+  },
+  {
+   "rank": 104,
+   "repository": "pbakaus/impeccable",
+   "url": "https://github.com/pbakaus/impeccable",
+   "stars": 125042,
+   "status": "held"
+  },
+  {
+   "rank": 105,
+   "repository": "addyosmani/agent-skills",
+   "url": "https://github.com/addyosmani/agent-skills",
+   "stars": 124020,
+   "status": "assessed",
+   "commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+   "ci_attested": false,
+   "component_timeouts": {},
+   "scanned_at": "2026-12-11T06:49:28.573203+00:00",
+   "rubric": "project-security-v3",
+   "overall": {
+    "grade": null,
+    "score": null,
+    "count": null,
+    "provisional": false
+   },
+   "categories": {
+    "dependency": {
+     "grade": null,
+     "score": null,
+     "count": 0
+    },
+    "iac": {
+     "grade": null,
+     "score": null,
+     "count": 0
+    },
+    "license": {
+     "grade": null,
+     "score": null,
+     "count": 0
+    },
+    "remediation": {
+     "grade": null,
+     "score": null,
+     "count": 0
+    },
+    "sast": {
+     "grade": null,
+     "score": null,
+     "count": 130
+    },
+    "secrets": {
+     "grade": null,
+     "score": null,
+     "count": 0
+    }
+   }
+  },
+  {
+   "rank": 106,
+   "repository": "2dust/v2rayN",
+   "url": "https://github.com/2dust/v2rayN",
+   "stars": 122565,
+   "status": "held"
+  },
+  {
+   "rank": 107,
+   "repository": "thedotmack/claude-mem",
+   "url": "https://github.com/thedotmack/claude-mem",
+   "stars": 122507,
+   "status": "held"
+  },
+  {
+   "rank": 108,
+   "repository": "sherlock-project/sherlock",
+   "url": "https://github.com/sherlock-project/sherlock",
+   "stars": 122294,
+   "status": "held"
+  },
+  {
+   "rank": 109,
+   "repository": "godotengine/godot",
+   "url": "https://github.com/godotengine/godot",
+   "stars": 121894,
+   "status": "held"
+  },
+  {
+   "rank": 110,
+   "repository": "immich-app/immich",
+   "url": "https://github.com/immich-app/immich",
+   "stars": 121252,
+   "status": "held"
+  },
+  {
+   "rank": 111,
+   "repository": "paperclipai/paperclip",
+   "url": "https://github.com/paperclipai/paperclip",
+   "stars": 120958,
+   "status": "held"
+  },
+  {
+   "rank": 112,
+   "repository": "mrdoob/three.js",
+   "url": "https://github.com/mrdoob/three.js",
+   "stars": 120843,
+   "status": "held"
+  },
+  {
+   "rank": 113,
+   "repository": "jaywcjlove/awesome-mac",
+   "url": "https://github.com/jaywcjlove/awesome-mac",
+   "stars": 120617,
+   "status": "assessed",
+   "commit": "eea68678ff176957cca0b12d3064b1806a39b0d5",
+   "ci_attested": false,
+   "component_timeouts": {},
+   "scanned_at": "2026-12-11T07:34:16.773113+00:00",
+   "rubric": "project-security-v3",
+   "overall": {
+    "grade": null,
+    "score": null,
+    "count": null,
+    "provisional": false
+   },
+   "categories": {
+    "dependency": {
+     "grade": null,
+     "score": null,
+     "count": 0
+    },
+    "iac": {
+     "grade": null,
+     "score": null,
+     "count": 2
+    },
+    "license": {
+     "grade": null,
+     "score": null,
+     "count": 0
+    },
+    "remediation": {
+     "grade": null,
+     "score": null,
+     "count": 0
+    },
+    "sast": {
+     "grade": null,
+     "score": null,
+     "count": 0
+    },
+    "secrets": {
+     "grade": null,
+     "score": null,
+     "count": 0
+    }
+   }
+  },
+  {
+   "rank": 114,
+   "repository": "justjavac/free-programming-books-zh_CN",
+   "url": "https://github.com/justjavac/free-programming-books-zh_CN",
+   "stars": 119797,
+   "status": "assessed",
+   "commit": "cc1108ac90f53a1fd4f773b61f5c6b91b91389ca",
+   "ci_attested": false,
+   "component_timeouts": {},
+   "scanned_at": "2026-12-11T07:37:09.991434+00:00",
+   "rubric": "project-security-v3",
+   "overall": {
+    "grade": null,
+    "score": null,
+    "count": null,
+    "provisional": false
+   },
+   "categories": {
+    "dependency": {
+     "grade": null,
+     "score": null,
+     "count": 0
+    },
+    "iac": {
+     "grade": null,
+     "score": null,
+     "count": 0
+    },
+    "license": {
+     "grade": null,
+     "score": null,
+     "count": 0
+    },
+    "remediation": {
+     "grade": null,
+     "score": null,
+     "count": 0
+    },
+    "sast": {
+     "grade": null,
+     "score": null,
+     "count": 0
+    },
+    "secrets": {
+     "grade": null,
+     "score": null,
+     "count": 0
+    }
+   }
+  },
+  {
+   "rank": 115,
+   "repository": "Panniantong/Agent-Reach",
+   "url": "https://github.com/Panniantong/Agent-Reach",
+   "stars": 119403,
+   "status": "assessed",
+   "commit": "8d9ecc1f5521fe7d223cde782aaa4005695e2671",
+   "ci_attested": false,
+   "component_timeouts": {},
+   "scanned_at": "2026-12-11T07:40:03.554429+00:00",
+   "rubric": "project-security-v3",
+   "overall": {
+    "grade": null,
+    "score": null,
+    "count": null,
+    "provisional": false
+   },
+   "categories": {
+    "dependency": {
+     "grade": null,
+     "score": null,
+     "count": 0
+    },
+    "iac": {
+     "grade": null,
+     "score": null,
+     "count": 2
+    },
+    "license": {
+     "grade": null,
+     "score": null,
+     "count": 0
+    },
+    "remediation": {
+     "grade": null,
+     "score": null,
+     "count": 0
+    },
+    "sast": {
+     "grade": null,
+     "score": null,
+     "count": 9
+    },
+    "secrets": {
+     "grade": null,
+     "score": null,
+     "count": 0
+    }
+   }
+  },
+  {
+   "rank": 116,
+   "repository": "supabase/supabase",
+   "url": "https://github.com/supabase/supabase",
+   "stars": 115964,
+   "status": "held"
+  },
+  {
+   "rank": 117,
+   "repository": "openai/whisper",
+   "url": "https://github.com/openai/whisper",
+   "stars": 114495,
+   "status": "assessed",
+   "commit": "86098128c0b4f24f0e2aa2994de830614b474227",
+   "ci_attested": false,
+   "component_timeouts": {},
+   "scanned_at": "2026-12-11T07:56:33.484479+00:00",
+   "rubric": "project-security-v3",
+   "overall": {
+    "grade": null,
+    "score": null,
+    "count": null,
+    "provisional": false
+   },
+   "categories": {
+    "dependency": {
+     "grade": null,
+     "score": null,
+     "count": 0
+    },
+    "iac": {
+     "grade": null,
+     "score": null,
+     "count": 0
+    },
+    "license": {
+     "grade": null,
+     "score": null,
+     "count": 0
+    },
+    "remediation": {
+     "grade": null,
+     "score": null,
+     "count": 0
+    },
+    "sast": {
+     "grade": null,
+     "score": null,
+     "count": 16
+    },
+    "secrets": {
+     "grade": null,
+     "score": null,
+     "count": 0
+    }
+   }
+  },
+  {
+   "rank": 118,
+   "repository": "d3/d3",
+   "url": "https://github.com/d3/d3",
+   "stars": 114116,
+   "status": "assessed",
+   "commit": "7b634fc81455388e8ac4c2f7fbf79b20e16b94a8",
+   "ci_attested": false,
+   "component_timeouts": {},
+   "scanned_at": "2026-12-11T08:00:28.203078+00:00",
+   "rubric": "project-security-v3",
+   "overall": {
+    "grade": null,
+    "score": null,
+    "count": null,
+    "provisional": false
+   },
+   "categories": {
+    "dependency": {
+     "grade": null,
+     "score": null,
+     "count": 0
+    },
+    "iac": {
+     "grade": null,
+     "score": null,
+     "count": 3
+    },
+    "license": {
+     "grade": null,
+     "score": null,
+     "count": 0
+    },
+    "remediation": {
+     "grade": null,
+     "score": null,
+     "count": 0
+    },
+    "sast": {
+     "grade": null,
+     "score": null,
+     "count": 1
+    },
+    "secrets": {
+     "grade": null,
+     "score": null,
+     "count": 0
+    }
+   }
+  },
+  {
+   "rank": 119,
+   "repository": "tauri-apps/tauri",
+   "url": "https://github.com/tauri-apps/tauri",
+   "stars": 113615,
+   "status": "held"
+  },
+  {
+   "rank": 120,
+   "repository": "papers-we-love/papers-we-love",
+   "url": "https://github.com/papers-we-love/papers-we-love",
+   "stars": 112269,
+   "status": "assessed",
+   "commit": "4d01c6b0969d29b6b512e910e7a379aa6262cf06",
+   "ci_attested": false,
+   "component_timeouts": {},
+   "scanned_at": "2026-12-11T08:06:50.787040+00:00",
+   "rubric": "project-security-v3",
+   "overall": {
+    "grade": null,
+    "score": null,
+    "count": null,
+    "provisional": false
+   },
+   "categories": {
+    "dependency": {
+     "grade": null,
+     "score": null,
+     "count": 0
+    },
+    "iac": {
+     "grade": null,
+     "score": null,
+     "count": 0
+    },
+    "license": {
+     "grade": null,
+     "score": null,
+     "count": 0
+    },
+    "remediation": {
+     "grade": null,
+     "score": null,
+     "count": 0
+    },
+    "sast": {
+     "grade": null,
+     "score": null,
+     "count": 0
+    },
+    "secrets": {
+     "grade": null,
+     "score": null,
+     "count": 0
+    }
+   }
+  },
+  {
+   "rank": 121,
+   "repository": "microsoft/TypeScript",
+   "url": "https://github.com/microsoft/TypeScript",
+   "stars": 112055,
+   "status": "not_assessed",
+   "reason": "no applied scan available"
+  },
+  {
+   "rank": 122,
+   "repository": "nexu-io/open-design",
+   "url": "https://github.com/nexu-io/open-design",
+   "stars": 111914,
+   "status": "held"
+  },
+  {
+   "rank": 123,
+   "repository": "fatedier/frp",
+   "url": "https://github.com/fatedier/frp",
+   "stars": 111167,
+   "status": "held"
+  },
+  {
+   "rank": 124,
+   "repository": "google-gemini/gemini-cli",
+   "url": "https://github.com/google-gemini/gemini-cli",
+   "stars": 109897,
+   "status": "held"
+  },
+  {
+   "rank": 125,
+   "repository": "rasbt/LLMs-from-scratch",
+   "url": "https://github.com/rasbt/LLMs-from-scratch",
+   "stars": 109833,
+   "status": "held"
+  },
+  {
+   "rank": 126,
+   "repository": "ruanyf/weekly",
+   "url": "https://github.com/ruanyf/weekly",
+   "stars": 109718,
+   "status": "assessed",
+   "commit": "2343e724bfd1b93a3867ac35316e0ce8b892fb44",
+   "ci_attested": false,
+   "component_timeouts": {},
+   "scanned_at": "2026-12-11T13:18:18.305159+00:00",
+   "rubric": "project-security-v3",
+   "overall": {
+    "grade": null,
+    "score": null,
+    "count": null,
+    "provisional": false
+   },
+   "categories": {
+    "dependency": {
+     "grade": null,
+     "score": null,
+     "count": 0
+    },
+    "iac": {
+     "grade": null,
+     "score": null,
+     "count": 0
+    },
+    "license": {
+     "grade": null,
+     "score": null,
+     "count": 0
+    },
+    "remediation": {
+     "grade": null,
+     "score": null,
+     "count": 0
+    },
+    "sast": {
+     "grade": null,
+     "score": null,
+     "count": 0
+    },
+    "secrets": {
+     "grade": null,
+     "score": null,
+     "count": 0
+    }
+   }
+  },
+  {
+   "rank": 127,
+   "repository": "axios/axios",
+   "url": "https://github.com/axios/axios",
+   "stars": 109466,
+   "status": "held"
+  },
+  {
+   "rank": 128,
+   "repository": "denoland/deno",
+   "url": "https://github.com/denoland/deno",
+   "stars": 109167,
+   "status": "held"
+  },
+  {
+   "rank": 129,
+   "repository": "D4Vinci/Scrapling",
+   "url": "https://github.com/D4Vinci/Scrapling",
+   "stars": 109006,
+   "status": "held"
+  },
+  {
+   "rank": 130,
+   "repository": "tt-a1i/archify",
+   "url": "https://github.com/tt-a1i/archify",
+   "stars": 107722,
+   "status": "held"
+  },
+  {
+   "rank": 131,
+   "repository": "ruvnet/RuView",
+   "url": "https://github.com/ruvnet/RuView",
+   "stars": 106977,
+   "status": "held"
+  },
+  {
+   "rank": 132,
+   "repository": "pytorch/pytorch",
+   "url": "https://github.com/pytorch/pytorch",
+   "stars": 105995,
+   "status": "held"
+  },
+  {
+   "rank": 133,
+   "repository": "goldbergyoni/nodebestpractices",
+   "url": "https://github.com/goldbergyoni/nodebestpractices",
+   "stars": 105809,
+   "status": "assessed",
+   "commit": "dc3d60c29d5483d9ea99cf261bbd6203516a2ba7",
+   "ci_attested": false,
+   "component_timeouts": {},
+   "scanned_at": "2026-12-11T13:33:02.424794+00:00",
+   "rubric": "project-security-v3",
+   "overall": {
+    "grade": null,
+    "score": null,
+    "count": null,
+    "provisional": false
+   },
+   "categories": {
+    "dependency": {
+     "grade": null,
+     "score": null,
+     "count": 0
+    },
+    "iac": {
+     "grade": null,
+     "score": null,
+     "count": 4
+    },
+    "license": {
+     "grade": null,
+     "score": null,
+     "count": 0
+    },
+    "remediation": {
+     "grade": null,
+     "score": null,
+     "count": 0
+    },
+    "sast": {
+     "grade": null,
+     "score": null,
+     "count": 0
+    },
+    "secrets": {
+     "grade": null,
+     "score": null,
+     "count": 0
+    }
+   }
+  },
+  {
+   "rank": 134,
+   "repository": "microsoft/terminal",
+   "url": "https://github.com/microsoft/terminal",
+   "stars": 105641,
+   "status": "held"
+  },
+  {
+   "rank": 135,
+   "repository": "fastapi/fastapi",
+   "url": "https://github.com/fastapi/fastapi",
+   "stars": 105344,
+   "status": "held"
+  },
+  {
+   "rank": 136,
+   "repository": "deepseek-ai/DeepSeek-V3",
+   "url": "https://github.com/deepseek-ai/DeepSeek-V3",
+   "stars": 105016,
+   "status": "assessed",
+   "commit": "9b4e9788e4a3a731f7567338ed15d3ec549ce03b",
+   "ci_attested": false,
+   "component_timeouts": {},
+   "scanned_at": "2026-12-11T13:37:49.753785+00:00",
+   "rubric": "project-security-v3",
+   "overall": {
+    "grade": null,
+    "score": null,
+    "count": null,
+    "provisional": false
+   },
+   "categories": {
+    "dependency": {
+     "grade": null,
+     "score": null,
+     "count": 0
+    },
+    "iac": {
+     "grade": null,
+     "score": null,
+     "count": 0
+    },
+    "license": {
+     "grade": null,
+     "score": null,
+     "count": 0
+    },
+    "remediation": {
+     "grade": null,
+     "score": null,
+     "count": 0
+    },
+    "sast": {
+     "grade": null,
+     "score": null,
+     "count": 16
+    },
+    "secrets": {
+     "grade": null,
+     "score": null,
+     "count": 0
+    }
+   }
+  },
+  {
+   "rank": 137,
+   "repository": "Anduin2017/HowToCook",
+   "url": "https://github.com/Anduin2017/HowToCook",
+   "stars": 104684,
+   "status": "assessed",
+   "commit": "58c1b9af7900a9489c340bca39ef94a9a62314b1",
+   "ci_attested": false,
+   "component_timeouts": {},
+   "scanned_at": "2026-12-11T13:39:30.108738+00:00",
+   "rubric": "project-security-v3",
+   "overall": {
+    "grade": null,
+    "score": null,
+    "count": null,
+    "provisional": false
+   },
+   "categories": {
+    "dependency": {
+     "grade": null,
+     "score": null,
+     "count": 0
+    },
+    "iac": {
+     "grade": null,
+     "score": null,
+     "count": 1
+    },
+    "license": {
+     "grade": null,
+     "score": null,
+     "count": 0
+    },
+    "remediation": {
+     "grade": null,
+     "score": null,
+     "count": 0
+    },
+    "sast": {
+     "grade": null,
+     "score": null,
+     "count": 4
+    },
+    "secrets": {
+     "grade": null,
+     "score": null,
+     "count": 0
+    }
+   }
+  },
+  {
+   "rank": 138,
+   "repository": "neovim/neovim",
+   "url": "https://github.com/neovim/neovim",
+   "stars": 104378,
+   "status": "held"
+  },
+  {
+   "rank": 139,
+   "repository": "localsend/localsend",
+   "url": "https://github.com/localsend/localsend",
+   "stars": 103313,
+   "status": "held"
+  },
+  {
+   "rank": 140,
+   "repository": "react/create-react-app",
+   "url": "https://github.com/react/create-react-app",
+   "stars": 103195,
+   "status": "held"
+  },
+  {
+   "rank": 141,
+   "repository": "NationalSecurityAgency/ghidra",
+   "url": "https://github.com/NationalSecurityAgency/ghidra",
+   "stars": 102748,
+   "status": "held"
+  },
+  {
+   "rank": 142,
+   "repository": "microsoft/playwright",
+   "url": "https://github.com/microsoft/playwright",
+   "stars": 102321,
+   "status": "held"
+  },
+  {
+   "rank": 143,
+   "repository": "karpathy/autoresearch",
+   "url": "https://github.com/karpathy/autoresearch",
+   "stars": 101938,
+   "status": "assessed",
+   "commit": "228791fb499afffb54b46200aca536f79142f117",
+   "ci_attested": false,
+   "component_timeouts": {},
+   "scanned_at": "2026-12-11T14:00:30.172965+00:00",
+   "rubric": "project-security-v3",
+   "overall": {
+    "grade": null,
+    "score": null,
+    "count": null,
+    "provisional": false
+   },
+   "categories": {
+    "dependency": {
+     "grade": null,
+     "score": null,
+     "count": 0
+    },
+    "iac": {
+     "grade": null,
+     "score": null,
+     "count": 0
+    },
+    "license": {
+     "grade": null,
+     "score": null,
+     "count": 0
+    },
+    "remediation": {
+     "grade": null,
+     "score": null,
+     "count": 0
+    },
+    "sast": {
+     "grade": null,
+     "score": null,
+     "count": 12
+    },
+    "secrets": {
+     "grade": null,
+     "score": null,
+     "count": 0
+    }
+   }
+  },
+  {
+   "rank": 144,
+   "repository": "angular/angular",
+   "url": "https://github.com/angular/angular",
+   "stars": 101678,
+   "status": "held"
+  },
+  {
+   "rank": 145,
+   "repository": "mtdvio/every-programmer-should-know",
+   "url": "https://github.com/mtdvio/every-programmer-should-know",
+   "stars": 100704,
+   "status": "assessed",
+   "commit": "e47b7c483b27475f48a01c3a176b724dbfb6d2de",
+   "ci_attested": false,
+   "component_timeouts": {},
+   "scanned_at": "2026-12-11T14:04:20.357710+00:00",
+   "rubric": "project-security-v3",
+   "overall": {
+    "grade": null,
+    "score": null,
+    "count": null,
+    "provisional": false
+   },
+   "categories": {
+    "dependency": {
+     "grade": null,
+     "score": null,
+     "count": 0
+    },
+    "iac": {
+     "grade": null,
+     "score": null,
+     "count": 0
+    },
+    "license": {
+     "grade": null,
+     "score": null,
+     "count": 0
+    },
+    "remediation": {
+     "grade": null,
+     "score": null,
+     "count": 0
+    },
+    "sast": {
+     "grade": null,
+     "score": null,
+     "count": 0
+    },
+    "secrets": {
+     "grade": null,
+     "score": null,
+     "count": 0
+    }
+   }
+  },
+  {
+   "rank": 146,
+   "repository": "ant-design/ant-design",
+   "url": "https://github.com/ant-design/ant-design",
+   "stars": 100547,
+   "status": "held"
+  },
+  {
+   "rank": 147,
+   "repository": "OpenCut-app/OpenCut",
+   "url": "https://github.com/OpenCut-app/OpenCut",
+   "stars": 100289,
+   "status": "assessed",
+   "commit": "e668010778568641babef2cc40be4703ae6916d6",
+   "ci_attested": false,
+   "component_timeouts": {},
+   "scanned_at": "2026-12-11T14:07:31.800573+00:00",
+   "rubric": "project-security-v3",
+   "overall": {
+    "grade": null,
+    "score": null,
+    "count": null,
+    "provisional": false
+   },
+   "categories": {
+    "dependency": {
+     "grade": null,
+     "score": null,
+     "count": 0
+    },
+    "iac": {
+     "grade": null,
+     "score": null,
+     "count": 2
+    },
+    "license": {
+     "grade": null,
+     "score": null,
+     "count": 0
+    },
+    "remediation": {
+     "grade": null,
+     "score": null,
+     "count": 0
+    },
+    "sast": {
+     "grade": null,
+     "score": null,
+     "count": 2
+    },
+    "secrets": {
+     "grade": null,
+     "score": null,
+     "count": 0
+    }
+   }
+  },
+  {
+   "rank": 148,
+   "repository": "mui/material-ui",
+   "url": "https://github.com/mui/material-ui",
+   "stars": 99477,
+   "status": "held"
+  },
+  {
+   "rank": 149,
+   "repository": "hacksider/Deep-Live-Cam",
+   "url": "https://github.com/hacksider/Deep-Live-Cam",
+   "stars": 99446,
+   "status": "assessed",
+   "commit": "d021758deb8b3f4454b111c03caee6b6b2aa0740",
+   "ci_attested": false,
+   "component_timeouts": {},
+   "scanned_at": "2026-12-11T14:13:40.019870+00:00",
+   "rubric": "project-security-v3",
+   "overall": {
+    "grade": null,
+    "score": null,
+    "count": null,
+    "provisional": false
+   },
+   "categories": {
+    "dependency": {
+     "grade": null,
+     "score": null,
+     "count": 0
+    },
+    "iac": {
+     "grade": null,
+     "score": null,
+     "count": 1
+    },
+    "license": {
+     "grade": null,
+     "score": null,
+     "count": 0
+    },
+    "remediation": {
+     "grade": null,
+     "score": null,
+     "count": 0
+    },
+    "sast": {
+     "grade": null,
+     "score": null,
+     "count": 5
+    },
+    "secrets": {
+     "grade": null,
+     "score": null,
+     "count": 0
+    }
+   }
+  },
+  {
+   "rank": 150,
+   "repository": "tailwindlabs/tailwindcss",
+   "url": "https://github.com/tailwindlabs/tailwindcss",
+   "stars": 99241,
+   "status": "assessed",
+   "commit": "4a74dde2ee972de7f58548ac6f8b626ffc19f002",
+   "ci_attested": false,
+   "component_timeouts": {},
+   "scanned_at": "2026-12-11T14:15:15.900027+00:00",
+   "rubric": "project-security-v3",
+   "overall": {
+    "grade": null,
+    "score": null,
+    "count": null,
+    "provisional": false
+   },
+   "categories": {
+    "dependency": {
+     "grade": null,
+     "score": null,
+     "count": 0
+    },
+    "iac": {
+     "grade": null,
+     "score": null,
+     "count": 0
+    },
+    "license": {
+     "grade": null,
+     "score": null,
+     "count": 0
+    },
+    "remediation": {
+     "grade": null,
+     "score": null,
+     "count": 0
+    },
+    "sast": {
+     "grade": null,
+     "score": null,
+     "count": 96
+    },
+    "secrets": {
+     "grade": null,
+     "score": null,
+     "count": 0
+    }
+   }
+  },
+  {
+   "rank": 151,
+   "repository": "punkpeye/awesome-mcp-servers",
+   "url": "https://github.com/punkpeye/awesome-mcp-servers",
+   "stars": 99043,
+   "status": "assessed",
+   "commit": "f4bde9c689032d677b600f3c1dcf5d32f2c12ac6",
+   "ci_attested": false,
+   "component_timeouts": {},
+   "scanned_at": "2026-12-11T14:16:44.400095+00:00",
+   "rubric": "project-security-v3",
+   "overall": {
+    "grade": null,
+    "score": null,
+    "count": null,
+    "provisional": false
+   },
+   "categories": {
+    "dependency": {
+     "grade": null,
+     "score": null,
+     "count": 0
+    },
+    "iac": {
+     "grade": null,
+     "score": null,
+     "count": 0
+    },
+    "license": {
+     "grade": null,
+     "score": null,
+     "count": 0
+    },
+    "remediation": {
+     "grade": null,
+     "score": null,
+     "count": 0
+    },
+    "sast": {
+     "grade": null,
+     "score": null,
+     "count": 0
+    },
+    "secrets": {
+     "grade": null,
+     "score": null,
+     "count": 0
+    }
+   }
+  },
+  {
+   "rank": 152,
+   "repository": "florinpop17/app-ideas",
+   "url": "https://github.com/florinpop17/app-ideas",
+   "stars": 98888,
+   "status": "assessed",
+   "commit": "9e8dd00f10b881babc273d66949b7ffa0e310097",
+   "ci_attested": false,
+   "component_timeouts": {},
+   "scanned_at": "2026-12-11T14:18:12.205310+00:00",
+   "rubric": "project-security-v3",
+   "overall": {
+    "grade": null,
+    "score": null,
+    "count": null,
+    "provisional": false
+   },
+   "categories": {
+    "dependency": {
+     "grade": null,
+     "score": null,
+     "count": 0
+    },
+    "iac": {
+     "grade": null,
+     "score": null,
+     "count": 0
+    },
+    "license": {
+     "grade": null,
+     "score": null,
+     "count": 0
+    },
+    "remediation": {
+     "grade": null,
+     "score": null,
+     "count": 0
+    },
+    "sast": {
+     "grade": null,
+     "score": null,
+     "count": 0
+    },
+    "secrets": {
+     "grade": null,
+     "score": null,
+     "count": 0
+    }
+   }
+  },
+  {
+   "rank": 153,
+   "repository": "vllm-project/vllm",
+   "url": "https://github.com/vllm-project/vllm",
+   "stars": 98652,
+   "status": "held"
+  },
+  {
+   "rank": 154,
+   "repository": "Stirling-Tools/Stirling-PDF",
+   "url": "https://github.com/Stirling-Tools/Stirling-PDF",
+   "stars": 98623,
+   "status": "held"
+  },
+  {
+   "rank": 155,
+   "repository": "heygen-com/hyperframes",
+   "url": "https://github.com/heygen-com/hyperframes",
+   "stars": 98573,
+   "status": "held"
+  },
+  {
+   "rank": 156,
+   "repository": "nvbn/thefuck",
+   "url": "https://github.com/nvbn/thefuck",
+   "stars": 98188,
+   "status": "assessed",
+   "commit": "c7e7e1d884d3bb241ea6448f72a989434c2a35ec",
+   "ci_attested": false,
+   "component_timeouts": {},
+   "scanned_at": "2026-12-11T14:35:07.807033+00:00",
+   "rubric": "project-security-v3",
+   "overall": {
+    "grade": null,
+    "score": null,
+    "count": null,
+    "provisional": false
+   },
+   "categories": {
+    "dependency": {
+     "grade": null,
+     "score": null,
+     "count": 0
+    },
+    "iac": {
+     "grade": null,
+     "score": null,
+     "count": 10
+    },
+    "license": {
+     "grade": null,
+     "score": null,
+     "count": 0
+    },
+    "remediation": {
+     "grade": null,
+     "score": null,
+     "count": 0
+    },
+    "sast": {
+     "grade": null,
+     "score": null,
+     "count": 6
+    },
+    "secrets": {
+     "grade": null,
+     "score": null,
+     "count": 0
+    }
+   }
+  },
+  {
+   "rank": 157,
+   "repository": "3b1b/manim",
+   "url": "https://github.com/3b1b/manim",
+   "stars": 97593,
+   "status": "assessed",
+   "commit": "fafa083a4fb274bba9cabde0b6e2f50ba6da0622",
+   "ci_attested": false,
+   "component_timeouts": {},
+   "scanned_at": "2026-12-11T14:36:38.989630+00:00",
+   "rubric": "project-security-v3",
+   "overall": {
+    "grade": null,
+    "score": null,
+    "count": null,
+    "provisional": false
+   },
+   "categories": {
+    "dependency": {
+     "grade": null,
+     "score": null,
+     "count": 0
+    },
+    "iac": {
+     "grade": null,
+     "score": null,
+     "count": 1
+    },
+    "license": {
+     "grade": null,
+     "score": null,
+     "count": 0
+    },
+    "remediation": {
+     "grade": null,
+     "score": null,
+     "count": 0
+    },
+    "sast": {
+     "grade": null,
+     "score": null,
+     "count": 49
+    },
+    "secrets": {
+     "grade": null,
+     "score": null,
+     "count": 0
+    }
+   }
+  },
+  {
+   "rank": 158,
+   "repository": "oven-sh/bun",
+   "url": "https://github.com/oven-sh/bun",
+   "stars": 97436,
+   "status": "held"
+  },
+  {
+   "rank": 159,
+   "repository": "microsoft/Web-Dev-For-Beginners",
+   "url": "https://github.com/microsoft/Web-Dev-For-Beginners",
+   "stars": 97306,
+   "status": "held"
+  },
+  {
+   "rank": 160,
+   "repository": "Ebony-Vinyl/dsh-our-free-model",
+   "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
+   "stars": 97107,
+   "status": "held"
+  },
+  {
+   "rank": 161,
+   "repository": "zed-industries/zed",
+   "url": "https://github.com/zed-industries/zed",
+   "stars": 96699,
+   "status": "held"
+  },
+  {
+   "rank": 162,
+   "repository": "pingdotgg/t3code",
+   "url": "https://github.com/pingdotgg/t3code",
+   "stars": 96487,
+   "status": "held"
+  },
+  {
+   "rank": 163,
+   "repository": "odysseus-dev/odysseus",
+   "url": "https://github.com/odysseus-dev/odysseus",
+   "stars": 96324,
+   "status": "assessed",
+   "commit": "e3d13f40dadc60c6f717389b26ab9a6de9914919",
+   "ci_attested": false,
+   "component_timeouts": {},
+   "scanned_at": "2026-12-11T15:11:56.089617+00:00",
+   "rubric": "project-security-v3",
+   "overall": {
+    "grade": null,
+    "score": null,
+    "count": null,
+    "provisional": false
+   },
+   "categories": {
+    "dependency": {
+     "grade": null,
+     "score": null,
+     "count": 0
+    },
+    "iac": {
+     "grade": null,
+     "score": null,
+     "count": 53
+    },
+    "license": {
+     "grade": null,
+     "score": null,
+     "count": 0
+    },
+    "remediation": {
+     "grade": null,
+     "score": null,
+     "count": 0
+    },
+    "sast": {
+     "grade": null,
+     "score": null,
+     "count": 285
+    },
+    "secrets": {
+     "grade": null,
+     "score": null,
+     "count": 0
+    }
+   }
+  },
+  {
+   "rank": 164,
+   "repository": "nvm-sh/nvm",
+   "url": "https://github.com/nvm-sh/nvm",
+   "stars": 96312,
+   "status": "held"
+  },
+  {
+   "rank": 165,
+   "repository": "Egonex-AI/Understand-Anything",
+   "url": "https://github.com/Egonex-AI/Understand-Anything",
+   "stars": 96167,
+   "status": "assessed",
+   "commit": "772c02e7e29f686adeb863a6424ad34d119bc8bc",
+   "ci_attested": false,
+   "component_timeouts": {},
+   "scanned_at": "2026-12-11T15:15:00.844846+00:00",
+   "rubric": "project-security-v3",
+   "overall": {
+    "grade": null,
+    "score": null,
+    "count": null,
+    "provisional": false
+   },
+   "categories": {
+    "dependency": {
+     "grade": null,
+     "score": null,
+     "count": 0
+    },
+    "iac": {
+     "grade": null,
+     "score": null,
+     "count": 2
+    },
+    "license": {
+     "grade": null,
+     "score": null,
+     "count": 0
+    },
+    "remediation": {
+     "grade": null,
+     "score": null,
+     "count": 0
+    },
+    "sast": {
+     "grade": null,
+     "score": null,
+     "count": 45
+    },
+    "secrets": {
+     "grade": null,
+     "score": null,
+     "count": 0
+    }
+   }
+  },
+  {
+   "rank": 166,
+   "repository": "puppeteer/puppeteer",
+   "url": "https://github.com/puppeteer/puppeteer",
+   "stars": 95961,
+   "status": "held"
+  },
+  {
+   "rank": 167,
+   "repository": "infiniflow/ragflow",
+   "url": "https://github.com/infiniflow/ragflow",
+   "stars": 95444,
+   "status": "held"
+  },
+  {
+   "rank": 168,
+   "repository": "louislam/uptime-kuma",
+   "url": "https://github.com/louislam/uptime-kuma",
+   "stars": 95413,
+   "status": "held"
+  },
+  {
+   "rank": 169,
+   "repository": "OpenHands/OpenHands",
+   "url": "https://github.com/OpenHands/OpenHands",
+   "stars": 95341,
+   "status": "held"
+  },
+  {
+   "rank": 170,
+   "repository": "iluwatar/java-design-patterns",
+   "url": "https://github.com/iluwatar/java-design-patterns",
+   "stars": 94918,
+   "status": "assessed",
+   "commit": "4cabb204f240240bea319605a5ffa46ded728001",
+   "ci_attested": false,
+   "component_timeouts": {},
+   "scanned_at": "2026-12-11T15:25:05.433395+00:00",
+   "rubric": "project-security-v3",
+   "overall": {
+    "grade": null,
+    "score": null,
+    "count": null,
+    "provisional": false
+   },
+   "categories": {
+    "dependency": {
+     "grade": null,
+     "score": null,
+     "count": 0
+    },
+    "iac": {
+     "grade": null,
+     "score": null,
+     "count": 15
+    },
+    "license": {
+     "grade": null,
+     "score": null,
+     "count": 0
+    },
+    "remediation": {
+     "grade": null,
+     "score": null,
+     "count": 0
+    },
+    "sast": {
+     "grade": null,
+     "score": null,
+     "count": 7
+    },
+    "secrets": {
+     "grade": null,
+     "score": null,
+     "count": 0
+    }
+   }
+  },
+  {
+   "rank": 171,
+   "repository": "ryanmcdermott/clean-code-javascript",
+   "url": "https://github.com/ryanmcdermott/clean-code-javascript",
+   "stars": 94671,
+   "status": "assessed",
+   "commit": "5311f64b03fc0c2450ab17a45ee9818669c8b9b5",
+   "ci_attested": false,
+   "component_timeouts": {},
+   "scanned_at": "2026-12-11T15:26:33.132235+00:00",
+   "rubric": "project-security-v3",
+   "overall": {
+    "grade": null,
+    "score": null,
+    "count": null,
+    "provisional": false
+   },
+   "categories": {
+    "dependency": {
+     "grade": null,
+     "score": null,
+     "count": 0
+    },
+    "iac": {
+     "grade": null,
+     "score": null,
+     "count": 0
+    },
+    "license": {
+     "grade": null,
+     "score": null,
+     "count": 0
+    },
+    "remediation": {
+     "grade": null,
+     "score": null,
+     "count": 0
+    },
+    "sast": {
+     "grade": null,
+     "score": null,
+     "count": 0
+    },
+    "secrets": {
+     "grade": null,
+     "score": null,
+     "count": 0
+    }
+   }
+  },
+  {
+   "rank": 172,
+   "repository": "PaddlePaddle/PaddleOCR",
+   "url": "https://github.com/PaddlePaddle/PaddleOCR",
+   "stars": 94190,
+   "status": "held"
+  },
+  {
+   "rank": 173,
+   "repository": "cheaper-inference/OmniRoute",
+   "url": "https://github.com/cheaper-inference/OmniRoute",
+   "stars": 93486,
+   "status": "not_assessed",
+   "reason": "no applied scan available"
+  },
+  {
+   "rank": 174,
+   "repository": "astral-sh/uv",
+   "url": "https://github.com/astral-sh/uv",
+   "stars": 93191,
+   "status": "held"
+  },
+  {
+   "rank": 175,
+   "repository": "home-assistant/core",
+   "url": "https://github.com/home-assistant/core",
+   "stars": 92795,
+   "status": "held"
+  },
+  {
+   "rank": 176,
+   "repository": "modelcontextprotocol/servers",
+   "url": "https://github.com/modelcontextprotocol/servers",
+   "stars": 92756,
+   "status": "held"
+  },
+  {
+   "rank": 177,
+   "repository": "microsoft/ML-For-Beginners",
+   "url": "https://github.com/microsoft/ML-For-Beginners",
+   "stars": 92741,
+   "status": "assessed",
+   "commit": "05bede7b2a785205f7667f83f91272f7320d06b8",
+   "ci_attested": false,
+   "component_timeouts": {},
+   "scanned_at": "2026-12-11T15:44:37.878399+00:00",
+   "rubric": "project-security-v3",
+   "overall": {
+    "grade": null,
+    "score": null,
+    "count": null,
+    "provisional": false
+   },
+   "categories": {
+    "dependency": {
+     "grade": null,
+     "score": null,
+     "count": 0
+    },
+    "iac": {
+     "grade": null,
+     "score": null,
+     "count": 2
+    },
+    "license": {
+     "grade": null,
+     "score": null,
+     "count": 0
+    },
+    "remediation": {
+     "grade": null,
+     "score": null,
+     "count": 0
+    },
+    "sast": {
+     "grade": null,
+     "score": null,
+     "count": 28
+    },
+    "secrets": {
+     "grade": null,
+     "score": null,
+     "count": 0
+    }
+   }
+  },
+  {
+   "rank": 178,
+   "repository": "koala73/worldmonitor",
+   "url": "https://github.com/koala73/worldmonitor",
+   "stars": 92638,
+   "status": "held"
+  },
+  {
+   "rank": 179,
+   "repository": "bitcoin/bitcoin",
+   "url": "https://github.com/bitcoin/bitcoin",
+   "stars": 92342,
+   "status": "held"
+  },
+  {
+   "rank": 180,
+   "repository": "MunGell/awesome-for-beginners",
+   "url": "https://github.com/MunGell/awesome-for-beginners",
+   "stars": 92317,
+   "status": "assessed",
+   "commit": "f7305759152e612c4f77bc373b04f2a700669741",
+   "ci_attested": false,
+   "component_timeouts": {},
+   "scanned_at": "2026-12-11T15:54:50.238917+00:00",
+   "rubric": "project-security-v3",
+   "overall": {
+    "grade": null,
+    "score": null,
+    "count": null,
+    "provisional": false
+   },
+   "categories": {
+    "dependency": {
+     "grade": null,
+     "score": null,
+     "count": 0
+    },
+    "iac": {
+     "grade": null,
+     "score": null,
+     "count": 1
+    },
+    "license": {
+     "grade": null,
+     "score": null,
+     "count": 0
+    },
+    "remediation": {
+     "grade": null,
+     "score": null,
+     "count": 0
+    },
+    "sast": {
+     "grade": null,
+     "score": null,
+     "count": 2
+    },
+    "secrets": {
+     "grade": null,
+     "score": null,
+     "count": 0
+    }
+   }
+  },
+  {
+   "rank": 181,
+   "repository": "deepseek-ai/DeepSeek-R1",
+   "url": "https://github.com/deepseek-ai/DeepSeek-R1",
+   "stars": 92087,
+   "status": "assessed",
+   "commit": "0cf78561f1d51c84a21b2190626b21116d5c68bb",
+   "ci_attested": false,
+   "component_timeouts": {},
+   "scanned_at": "2026-12-11T15:56:23.122933+00:00",
+   "rubric": "project-security-v3",
+   "overall": {
+    "grade": null,
+    "score": null,
+    "count": null,
+    "provisional": false
+   },
+   "categories": {
+    "dependency": {
+     "grade": null,
+     "score": null,
+     "count": 0
+    },
+    "iac": {
+     "grade": null,
+     "score": null,
+     "count": 0
+    },
+    "license": {
+     "grade": null,
+     "score": null,
+     "count": 0
+    },
+    "remediation": {
+     "grade": null,
+     "score": null,
+     "count": 0
+    },
+    "sast": {
+     "grade": null,
+     "score": null,
+     "count": 0
+    },
+    "secrets": {
+     "grade": null,
+     "score": null,
+     "count": 0
+    }
+   }
+  },
+  {
+   "rank": 182,
+   "repository": "opencv/opencv",
+   "url": "https://github.com/opencv/opencv",
+   "stars": 91981,
+   "status": "held"
+  },
+  {
+   "rank": 183,
+   "repository": "storybookjs/storybook",
+   "url": "https://github.com/storybookjs/storybook",
+   "stars": 91963,
+   "status": "held"
+  },
+  {
+   "rank": 184,
+   "repository": "ByteByteGoHq/system-design-101",
+   "url": "https://github.com/ByteByteGoHq/system-design-101",
+   "stars": 91675,
+   "status": "assessed",
+   "commit": "b28380a4710c5ec9638ec037d4168e288f334cba",
+   "ci_attested": false,
+   "component_timeouts": {},
+   "scanned_at": "2026-12-11T16:06:08.589841+00:00",
+   "rubric": "project-security-v3",
+   "overall": {
+    "grade": null,
+    "score": null,
+    "count": null,
+    "provisional": false
+   },
+   "categories": {
+    "dependency": {
+     "grade": null,
+     "score": null,
+     "count": 0
+    },
+    "iac": {
+     "grade": null,
+     "score": null,
+     "count": 0
+    },
+    "license": {
+     "grade": null,
+     "score": null,
+     "count": 0
+    },
+    "remediation": {
+     "grade": null,
+     "score": null,
+     "count": 0
+    },
+    "sast": {
+     "grade": null,
+     "score": null,
+     "count": 6
+    },
+    "secrets": {
+     "grade": null,
+     "score": null,
+     "count": 0
+    }
+   }
+  },
+  {
+   "rank": 185,
+   "repository": "syncthing/syncthing",
+   "url": "https://github.com/syncthing/syncthing",
+   "stars": 91644,
+   "status": "held"
+  },
+  {
+   "rank": 186,
+   "repository": "mermaid-js/mermaid",
+   "url": "https://github.com/mermaid-js/mermaid",
+   "stars": 91416,
+   "status": "held"
+  },
+  {
+   "rank": 187,
+   "repository": "django/django",
+   "url": "https://github.com/django/django",
+   "stars": 91307,
+   "status": "held"
+  },
+  {
+   "rank": 188,
+   "repository": "gohugoio/hugo",
+   "url": "https://github.com/gohugoio/hugo",
+   "stars": 90690,
+   "status": "held"
+  },
+  {
+   "rank": 189,
+   "repository": "sveltejs/svelte",
+   "url": "https://github.com/sveltejs/svelte",
+   "stars": 90291,
+   "status": "assessed",
+   "commit": "e1f6fbbdc250ca41ae5e6f96a3a9ef326a9c9245",
+   "ci_attested": false,
+   "component_timeouts": {},
+   "scanned_at": "2026-12-11T16:16:43.355633+00:00",
+   "rubric": "project-security-v3",
+   "overall": {
+    "grade": null,
+    "score": null,
+    "count": null,
+    "provisional": false
+   },
+   "categories": {
+    "dependency": {
+     "grade": null,
+     "score": null,
+     "count": 0
+    },
+    "iac": {
+     "grade": null,
+     "score": null,
+     "count": 10
+    },
+    "license": {
+     "grade": null,
+     "score": null,
+     "count": 0
+    },
+    "remediation": {
+     "grade": null,
+     "score": null,
+     "count": 0
+    },
+    "sast": {
+     "grade": null,
+     "score": null,
+     "count": 96
+    },
+    "secrets": {
+     "grade": null,
+     "score": null,
+     "count": 0
+    }
+   }
+  },
+  {
+   "rank": 190,
+   "repository": "PanJiaChen/vue-element-admin",
+   "url": "https://github.com/PanJiaChen/vue-element-admin",
+   "stars": 90061,
+   "status": "assessed",
+   "commit": "6858a9ad67483025f6a9432a926beb9327037be3",
+   "ci_attested": false,
+   "component_timeouts": {},
+   "scanned_at": "2026-12-11T16:18:13.106440+00:00",
+   "rubric": "project-security-v3",
+   "overall": {
+    "grade": null,
+    "score": null,
+    "count": null,
+    "provisional": false
+   },
+   "categories": {
+    "dependency": {
+     "grade": null,
+     "score": null,
+     "count": 0
+    },
+    "iac": {
+     "grade": null,
+     "score": null,
+     "count": 0
+    },
+    "license": {
+     "grade": null,
+     "score": null,
+     "count": 0
+    },
+    "remediation": {
+     "grade": null,
+     "score": null,
+     "count": 0
+    },
+    "sast": {
+     "grade": null,
+     "score": null,
+     "count": 4
+    },
+    "secrets": {
+     "grade": null,
+     "score": null,
+     "count": 0
+    }
+   }
+  },
+  {
+   "rank": 191,
+   "repository": "gin-gonic/gin",
+   "url": "https://github.com/gin-gonic/gin",
+   "stars": 89776,
+   "status": "held"
+  },
+  {
+   "rank": 192,
+   "repository": "datawhalechina/hello-agents",
+   "url": "https://github.com/datawhalechina/hello-agents",
+   "stars": 89737,
+   "status": "held"
+  },
+  {
+   "rank": 193,
+   "repository": "rtk-ai/rtk",
+   "url": "https://github.com/rtk-ai/rtk",
+   "stars": 89507,
+   "status": "held"
+  },
+  {
+   "rank": 194,
+   "repository": "ChatGPTNextWeb/NextChat",
+   "url": "https://github.com/ChatGPTNextWeb/NextChat",
+   "stars": 88981,
+   "status": "held"
+  },
+  {
+   "rank": 195,
+   "repository": "unclecode/crawl4ai",
+   "url": "https://github.com/unclecode/crawl4ai",
+   "stars": 88854,
+   "status": "held"
+  },
+  {
+   "rank": 196,
+   "repository": "666ghj/MiroFish",
+   "url": "https://github.com/666ghj/MiroFish",
+   "stars": 88081,
+   "status": "assessed",
+   "commit": "7657031ac01184afe2cb220f5ee3545573b5e843",
+   "ci_attested": false,
+   "component_timeouts": {},
+   "scanned_at": "2026-12-11T16:27:42.451757+00:00",
+   "rubric": "project-security-v3",
+   "overall": {
+    "grade": null,
+    "score": null,
+    "count": null,
+    "provisional": false
+   },
+   "categories": {
+    "dependency": {
+     "grade": null,
+     "score": null,
+     "count": 0
+    },
+    "iac": {
+     "grade": null,
+     "score": null,
+     "count": 15
+    },
+    "license": {
+     "grade": null,
+     "score": null,
+     "count": 0
+    },
+    "remediation": {
+     "grade": null,
+     "score": null,
+     "count": 0
+    },
+    "sast": {
+     "grade": null,
+     "score": null,
+     "count": 27
+    },
+    "secrets": {
+     "grade": null,
+     "score": null,
+     "count": 0
+    }
+   }
+  },
+  {
+   "rank": 197,
+   "repository": "career-ops-hq/career-ops",
+   "url": "https://github.com/career-ops-hq/career-ops",
+   "stars": 87903,
+   "status": "held"
+  },
+  {
+   "rank": 198,
+   "repository": "bregman-arie/devops-exercises",
+   "url": "https://github.com/bregman-arie/devops-exercises",
+   "stars": 87133,
+   "status": "assessed",
+   "commit": "9e49ef97f16377d901db01f3562187394828ca6a",
+   "ci_attested": false,
+   "component_timeouts": {},
+   "scanned_at": "2026-12-11T16:31:16.044932+00:00",
+   "rubric": "project-security-v3",
+   "overall": {
+    "grade": null,
+    "score": null,
+    "count": null,
+    "provisional": false
+   },
+   "categories": {
+    "dependency": {
+     "grade": null,
+     "score": null,
+     "count": 0
+    },
+    "iac": {
+     "grade": null,
+     "score": null,
+     "count": 60
+    },
+    "license": {
+     "grade": null,
+     "score": null,
+     "count": 0
+    },
+    "remediation": {
+     "grade": null,
+     "score": null,
+     "count": 0
+    },
+    "sast": {
+     "grade": null,
+     "score": null,
+     "count": 8
+    },
+    "secrets": {
+     "grade": null,
+     "score": null,
+     "count": 0
+    }
+   }
+  },
+  {
+   "rank": 199,
+   "repository": "OpenMontageInc/OpenMontage",
+   "url": "https://github.com/OpenMontageInc/OpenMontage",
+   "stars": 86975,
+   "status": "held"
+  },
+  {
+   "rank": 200,
+   "repository": "lobehub/lobehub",
+   "url": "https://github.com/lobehub/lobehub",
+   "stars": 86599,
    "status": "held"
   }
  ]

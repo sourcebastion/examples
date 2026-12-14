@@ -1,3 +1,4 @@
 # SourceBastion examples
 
-- [Top GitHub projects](https://sourcebastion.github.io/examples/top-github-projects/): SourceBastion grades for the 100 most-starred GitHub repositories, with grades and finding counts only. The methodology is on the page. `compile_table.py`, `projects.csv` and `data.json` are alongside it.
+- [Top 200 GitHub projects](https://sourcebastion.github.io/examples/top-github-projects/): SourceBastion security grades and counts, recalculated with `project-security-v3` from retained scans. See the page for coverage, publication rules and methodology.
+- [Public results](top-github-projects/data.json) · [Ranked project list](top-github-projects/projects.csv) · [Table compiler](top-github-projects/compile_table.py)
