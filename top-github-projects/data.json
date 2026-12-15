@@ -1,7 +1,7 @@
 {
  "snapshot_utc": "2026-11-11T00:11:12Z and 2026-12-11T01:43:46Z and 2026-12-11T12:08:03Z",
  "environment": "staging",
- "generated": "2026-12-14 21:23 UTC",
+ "generated": "2026-12-15 11:37 UTC",
  "rows": [
   {
    "rank": 1,
@@ -13,7 +13,7 @@
    "ci_attested": false,
    "component_timeouts": {},
    "scanned_at": "2026-12-05T04:43:04.488679+00:00",
-   "rubric": "project-security-v3",
+   "rubric": "project-security-v4",
    "overall": {
     "grade": "A",
     "score": "100",
@@ -63,7 +63,7 @@
    "ci_attested": false,
    "component_timeouts": {},
    "scanned_at": "2026-12-05T04:43:07.006920+00:00",
-   "rubric": "project-security-v3",
+   "rubric": "project-security-v4",
    "overall": {
     "grade": "A",
     "score": "100",
@@ -113,7 +113,7 @@
    "ci_attested": false,
    "component_timeouts": {},
    "scanned_at": "2026-12-05T04:46:04.259530+00:00",
-   "rubric": "project-security-v3",
+   "rubric": "project-security-v4",
    "overall": {
     "grade": "C",
     "score": "81.92493584032626712487098285",
@@ -177,7 +177,7 @@
    "ci_attested": false,
    "component_timeouts": {},
    "scanned_at": "2026-12-05T04:46:08.656093+00:00",
-   "rubric": "project-security-v3",
+   "rubric": "project-security-v4",
    "overall": {
     "grade": "A",
     "score": "99.59175170953613698363378599",
@@ -234,7 +234,7 @@
    "ci_attested": false,
    "component_timeouts": {},
    "scanned_at": "2026-12-05T04:49:04.382238+00:00",
-   "rubric": "project-security-v3",
+   "rubric": "project-security-v4",
    "overall": {
     "grade": "A",
     "score": "100",
@@ -284,7 +284,7 @@
    "ci_attested": false,
    "component_timeouts": {},
    "scanned_at": "2026-12-05T10:10:05.292941+00:00",
-   "rubric": "project-security-v3",
+   "rubric": "project-security-v4",
    "overall": {
     "grade": "B",
     "score": "88.85334700789627942313720997",
@@ -334,7 +334,7 @@
    "ci_attested": false,
    "component_timeouts": {},
    "scanned_at": "2026-12-05T04:49:06.477496+00:00",
-   "rubric": "project-security-v3",
+   "rubric": "project-security-v4",
    "overall": {
     "grade": "A",
     "score": "100",
@@ -384,7 +384,7 @@
    "ci_attested": false,
    "component_timeouts": {},
    "scanned_at": "2026-12-05T04:52:04.364069+00:00",
-   "rubric": "project-security-v3",
+   "rubric": "project-security-v4",
    "overall": {
     "grade": "A",
     "score": "100",
@@ -434,7 +434,7 @@
    "ci_attested": false,
    "component_timeouts": {},
    "scanned_at": "2026-12-05T04:52:06.477119+00:00",
-   "rubric": "project-security-v3",
+   "rubric": "project-security-v4",
    "overall": {
     "grade": "A",
     "score": "98.88888888888888888888888889",
@@ -484,7 +484,7 @@
    "ci_attested": false,
    "component_timeouts": {},
    "scanned_at": "2026-12-05T04:56:05.725282+00:00",
-   "rubric": "project-security-v3",
+   "rubric": "project-security-v4",
    "overall": {
     "grade": "C",
     "score": "88.81857603000028040478776844",
@@ -548,7 +548,7 @@
    "ci_attested": false,
    "component_timeouts": {},
    "scanned_at": "2026-12-05T04:56:09.461097+00:00",
-   "rubric": "project-security-v3",
+   "rubric": "project-security-v4",
    "overall": {
     "grade": "A",
     "score": "100",
@@ -605,7 +605,7 @@
    "ci_attested": false,
    "component_timeouts": {},
    "scanned_at": "2026-12-05T05:00:04.557440+00:00",
-   "rubric": "project-security-v3",
+   "rubric": "project-security-v4",
    "overall": {
     "grade": "A",
     "score": "97.77777777777777777777777778",
@@ -662,7 +662,7 @@
    "ci_attested": false,
    "component_timeouts": {},
    "scanned_at": "2026-12-05T04:59:04.507970+00:00",
-   "rubric": "project-security-v3",
+   "rubric": "project-security-v4",
    "overall": {
     "grade": "A",
     "score": "100",
@@ -726,7 +726,7 @@
    "ci_attested": false,
    "component_timeouts": {},
    "scanned_at": "2026-12-05T05:02:04.831832+00:00",
-   "rubric": "project-security-v3",
+   "rubric": "project-security-v4",
    "overall": {
     "grade": "A",
     "score": "100",
@@ -776,7 +776,7 @@
    "ci_attested": false,
    "component_timeouts": {},
    "scanned_at": "2026-12-05T05:04:04.747158+00:00",
-   "rubric": "project-security-v3",
+   "rubric": "project-security-v4",
    "overall": {
     "grade": "B",
     "score": "88.60034428938366224252229697",
@@ -840,7 +840,7 @@
    "ci_attested": false,
    "component_timeouts": {},
    "scanned_at": "2026-12-05T05:05:04.306365+00:00",
-   "rubric": "project-security-v3",
+   "rubric": "project-security-v4",
    "overall": {
     "grade": "A",
     "score": "100",
@@ -897,7 +897,7 @@
    "ci_attested": false,
    "component_timeouts": {},
    "scanned_at": "2026-12-05T05:07:04.528057+00:00",
-   "rubric": "project-security-v3",
+   "rubric": "project-security-v4",
    "overall": {
     "grade": "A",
     "score": "100",
@@ -975,7 +975,7 @@
    "ci_attested": false,
    "component_timeouts": {},
    "scanned_at": "2026-12-05T05:09:13.433559+00:00",
-   "rubric": "project-security-v3",
+   "rubric": "project-security-v4",
    "overall": {
     "grade": "C",
     "score": "74.85120960866558618426468656",
@@ -1046,7 +1046,7 @@
    "ci_attested": false,
    "component_timeouts": {},
    "scanned_at": "2026-12-05T05:43:04.428919+00:00",
-   "rubric": "project-security-v3",
+   "rubric": "project-security-v4",
    "overall": {
     "grade": "A",
     "score": "95.28595479208968317066103759",
@@ -1096,7 +1096,7 @@
    "ci_attested": false,
    "component_timeouts": {},
    "scanned_at": "2026-12-05T05:43:07.166236+00:00",
-   "rubric": "project-security-v3",
+   "rubric": "project-security-v4",
    "overall": {
     "grade": "B",
     "score": "85.2794971889668976284921234",
@@ -1153,7 +1153,7 @@
    "ci_attested": false,
    "component_timeouts": {},
    "scanned_at": "2026-12-05T05:46:04.429047+00:00",
-   "rubric": "project-security-v3",
+   "rubric": "project-security-v4",
    "overall": {
     "grade": "B",
     "score": "90.18693237074683682803995252",
@@ -1203,7 +1203,7 @@
    "ci_attested": false,
    "component_timeouts": {},
    "scanned_at": "2026-12-05T05:46:06.955684+00:00",
-   "rubric": "project-security-v3",
+   "rubric": "project-security-v4",
    "overall": {
     "grade": "A",
     "score": "98.88888888888888888888888889",
@@ -1281,7 +1281,7 @@
    "ci_attested": false,
    "component_timeouts": {},
    "scanned_at": "2026-12-05T05:50:04.715061+00:00",
-   "rubric": "project-security-v3",
+   "rubric": "project-security-v4",
    "overall": {
     "grade": "A",
     "score": "100",
@@ -1345,7 +1345,7 @@
    "ci_attested": false,
    "component_timeouts": {},
    "scanned_at": "2026-12-05T05:50:06.930330+00:00",
-   "rubric": "project-security-v3",
+   "rubric": "project-security-v4",
    "overall": {
     "grade": "A",
     "score": "100",
@@ -1395,7 +1395,7 @@
    "ci_attested": false,
    "component_timeouts": {},
    "scanned_at": "2026-12-05T05:54:20.162925+00:00",
-   "rubric": "project-security-v3",
+   "rubric": "project-security-v4",
    "overall": {
     "grade": "B",
     "score": "86.90229970899306022228603172",
@@ -1452,7 +1452,7 @@
    "ci_attested": false,
    "component_timeouts": {},
    "scanned_at": "2026-12-05T05:53:04.830951+00:00",
-   "rubric": "project-security-v3",
+   "rubric": "project-security-v4",
    "overall": {
     "grade": "A",
     "score": "100.000000000000000000000000",
@@ -1502,7 +1502,7 @@
    "ci_attested": false,
    "component_timeouts": {},
    "scanned_at": "2026-12-05T06:45:05.673388+00:00",
-   "rubric": "project-security-v3",
+   "rubric": "project-security-v4",
    "overall": {
     "grade": "F",
     "score": "49.4859572529983949167656521",
@@ -1552,7 +1552,7 @@
    "ci_attested": false,
    "component_timeouts": {},
    "scanned_at": "2026-12-05T05:58:04.819631+00:00",
-   "rubric": "project-security-v3",
+   "rubric": "project-security-v4",
    "overall": {
     "grade": "A",
     "score": "100",
@@ -1623,7 +1623,7 @@
    "ci_attested": false,
    "component_timeouts": {},
    "scanned_at": "2026-12-05T06:02:27.017412+00:00",
-   "rubric": "project-security-v3",
+   "rubric": "project-security-v4",
    "overall": {
     "grade": "C",
     "score": "72.70869315765120853144829235",
@@ -1680,7 +1680,7 @@
    "ci_attested": false,
    "component_timeouts": {},
    "scanned_at": "2026-12-05T06:07:04.123562+00:00",
-   "rubric": "project-security-v3",
+   "rubric": "project-security-v4",
    "overall": {
     "grade": "B",
     "score": "91.35843388104959914583665166",
@@ -1730,7 +1730,7 @@
    "ci_attested": false,
    "component_timeouts": {},
    "scanned_at": "2026-12-05T06:10:04.257133+00:00",
-   "rubric": "project-security-v3",
+   "rubric": "project-security-v4",
    "overall": {
     "grade": "C",
     "score": "77.61111111111111111111111111",
@@ -1794,7 +1794,7 @@
    "ci_attested": false,
    "component_timeouts": {},
    "scanned_at": "2026-12-05T06:14:05.750902+00:00",
-   "rubric": "project-security-v3",
+   "rubric": "project-security-v4",
    "overall": {
     "grade": "B",
     "score": "92.81766487206916156993900813",
@@ -1844,7 +1844,7 @@
    "ci_attested": false,
    "component_timeouts": {},
    "scanned_at": "2026-12-05T06:49:04.825569+00:00",
-   "rubric": "project-security-v3",
+   "rubric": "project-security-v4",
    "overall": {
     "grade": "A",
     "score": "97.90160532066849783488719694",
@@ -1894,7 +1894,7 @@
    "ci_attested": false,
    "component_timeouts": {},
    "scanned_at": "2026-12-05T06:49:09.098413+00:00",
-   "rubric": "project-security-v3",
+   "rubric": "project-security-v4",
    "overall": {
     "grade": "F",
     "score": "47.20377748295471613357586638",
@@ -1958,7 +1958,7 @@
    "ci_attested": false,
    "component_timeouts": {},
    "scanned_at": "2026-12-05T06:52:04.587388+00:00",
-   "rubric": "project-security-v3",
+   "rubric": "project-security-v4",
    "overall": {
     "grade": "A",
     "score": "100",
@@ -2036,7 +2036,7 @@
    "ci_attested": false,
    "component_timeouts": {},
    "scanned_at": "2026-12-05T06:52:06.838611+00:00",
-   "rubric": "project-security-v3",
+   "rubric": "project-security-v4",
    "overall": {
     "grade": "A",
     "score": "100",
@@ -2121,7 +2121,7 @@
    "ci_attested": false,
    "component_timeouts": {},
    "scanned_at": "2026-12-05T06:55:04.822881+00:00",
-   "rubric": "project-security-v3",
+   "rubric": "project-security-v4",
    "overall": {
     "grade": "A",
     "score": "100",
@@ -2192,7 +2192,7 @@
    "ci_attested": false,
    "component_timeouts": {},
    "scanned_at": "2026-12-05T20:09:05.547457+00:00",
-   "rubric": "project-security-v3",
+   "rubric": "project-security-v4",
    "overall": {
     "grade": "C",
     "score": "68.13876799301796363535309312",
@@ -2242,7 +2242,7 @@
    "ci_attested": false,
    "component_timeouts": {},
    "scanned_at": "2026-12-05T06:56:11.389346+00:00",
-   "rubric": "project-security-v3",
+   "rubric": "project-security-v4",
    "overall": {
     "grade": "C",
     "score": "67.34704755242991672060495839",
@@ -2320,7 +2320,7 @@
    "ci_attested": false,
    "component_timeouts": {},
    "scanned_at": "2026-12-05T06:58:04.165080+00:00",
-   "rubric": "project-security-v3",
+   "rubric": "project-security-v4",
    "overall": {
     "grade": "A",
     "score": "100",
@@ -2370,7 +2370,7 @@
    "ci_attested": false,
    "component_timeouts": {},
    "scanned_at": "2026-12-05T07:00:04.545406+00:00",
-   "rubric": "project-security-v3",
+   "rubric": "project-security-v4",
    "overall": {
     "grade": "A",
     "score": "99.83333333333333333333333333",
@@ -2434,7 +2434,7 @@
    "ci_attested": false,
    "component_timeouts": {},
    "scanned_at": "2026-12-05T21:11:08.679909+00:00",
-   "rubric": "project-security-v3",
+   "rubric": "project-security-v4",
    "overall": {
     "grade": "B",
     "score": "89.92974297619308060596785812",
@@ -2516,25 +2516,25 @@
    "stars": 128011,
    "status": "assessed",
    "commit": "952435f63acece7d2fcb4b4d3c1786c1c43603e0",
-   "ci_attested": false,
+   "ci_attested": true,
    "component_timeouts": {},
-   "scanned_at": "2026-12-11T06:36:08.691551+00:00",
-   "rubric": "project-security-v3",
+   "scanned_at": "2026-12-15T06:06:44.718807+00:00",
+   "rubric": "project-security-v4",
    "overall": {
-    "grade": null,
-    "score": null,
+    "grade": "C",
+    "score": "77.77777777777777777777777778",
     "count": null,
-    "provisional": false
+    "provisional": true
    },
    "categories": {
     "dependency": {
-     "grade": null,
-     "score": null,
+     "grade": "A",
+     "score": "100",
      "count": 0
     },
     "iac": {
-     "grade": null,
-     "score": null,
+     "grade": "A",
+     "score": "100",
      "count": 0
     },
     "license": {
@@ -2543,18 +2543,18 @@
      "count": 0
     },
     "remediation": {
-     "grade": null,
-     "score": null,
+     "grade": "A",
+     "score": "100",
      "count": 0
     },
     "sast": {
-     "grade": null,
-     "score": null,
+     "grade": "F",
+     "score": "0",
      "count": 294
     },
     "secrets": {
-     "grade": null,
-     "score": null,
+     "grade": "A",
+     "score": "100",
      "count": 0
     }
    }
@@ -2587,25 +2587,25 @@
    "stars": 124020,
    "status": "assessed",
    "commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
-   "ci_attested": false,
+   "ci_attested": true,
    "component_timeouts": {},
-   "scanned_at": "2026-12-11T06:49:28.573203+00:00",
-   "rubric": "project-security-v3",
+   "scanned_at": "2026-12-15T06:17:34.192595+00:00",
+   "rubric": "project-security-v4",
    "overall": {
-    "grade": null,
-    "score": null,
+    "grade": "B",
+    "score": "82.1460020986073059224754228",
     "count": null,
-    "provisional": false
+    "provisional": true
    },
    "categories": {
     "dependency": {
-     "grade": null,
-     "score": null,
+     "grade": "A",
+     "score": "100",
      "count": 0
     },
     "iac": {
-     "grade": null,
-     "score": null,
+     "grade": "A",
+     "score": "100",
      "count": 0
     },
     "license": {
@@ -2614,18 +2614,18 @@
      "count": 0
     },
     "remediation": {
-     "grade": null,
-     "score": null,
+     "grade": "A",
+     "score": "100",
      "count": 0
     },
     "sast": {
-     "grade": null,
-     "score": null,
-     "count": 130
+     "grade": "F",
+     "score": "19.65700944373287665113940259902694074828",
+     "count": 259
     },
     "secrets": {
-     "grade": null,
-     "score": null,
+     "grade": "A",
+     "score": "100",
      "count": 0
     }
    }
@@ -2686,25 +2686,25 @@
    "stars": 120617,
    "status": "assessed",
    "commit": "eea68678ff176957cca0b12d3064b1806a39b0d5",
-   "ci_attested": false,
+   "ci_attested": true,
    "component_timeouts": {},
-   "scanned_at": "2026-12-11T07:34:16.773113+00:00",
-   "rubric": "project-security-v3",
+   "scanned_at": "2026-12-15T07:35:41.740198+00:00",
+   "rubric": "project-security-v4",
    "overall": {
-    "grade": null,
-    "score": null,
+    "grade": "A",
+    "score": "97.43096440627115082519971854",
     "count": null,
-    "provisional": false
+    "provisional": true
    },
    "categories": {
     "dependency": {
-     "grade": null,
-     "score": null,
+     "grade": "A",
+     "score": "100",
      "count": 0
     },
     "iac": {
-     "grade": null,
-     "score": null,
+     "grade": "B",
+     "score": "84.58578643762690495119831127579030192143",
      "count": 2
     },
     "license": {
@@ -2713,18 +2713,18 @@
      "count": 0
     },
     "remediation": {
-     "grade": null,
-     "score": null,
+     "grade": "A",
+     "score": "100",
      "count": 0
     },
     "sast": {
-     "grade": null,
-     "score": null,
+     "grade": "A",
+     "score": "100",
      "count": 0
     },
     "secrets": {
-     "grade": null,
-     "score": null,
+     "grade": "A",
+     "score": "100",
      "count": 0
     }
    }
@@ -2736,25 +2736,25 @@
    "stars": 119797,
    "status": "assessed",
    "commit": "cc1108ac90f53a1fd4f773b61f5c6b91b91389ca",
-   "ci_attested": false,
+   "ci_attested": true,
    "component_timeouts": {},
-   "scanned_at": "2026-12-11T07:37:09.991434+00:00",
-   "rubric": "project-security-v3",
+   "scanned_at": "2026-12-15T07:38:02.202709+00:00",
+   "rubric": "project-security-v4",
    "overall": {
-    "grade": null,
-    "score": null,
+    "grade": "A",
+    "score": "100",
     "count": null,
-    "provisional": false
+    "provisional": true
    },
    "categories": {
     "dependency": {
-     "grade": null,
-     "score": null,
+     "grade": "A",
+     "score": "100",
      "count": 0
     },
     "iac": {
-     "grade": null,
-     "score": null,
+     "grade": "A",
+     "score": "100",
      "count": 0
     },
     "license": {
@@ -2763,18 +2763,18 @@
      "count": 0
     },
     "remediation": {
-     "grade": null,
-     "score": null,
+     "grade": "A",
+     "score": "100",
      "count": 0
     },
     "sast": {
-     "grade": null,
-     "score": null,
+     "grade": "A",
+     "score": "100",
      "count": 0
     },
     "secrets": {
-     "grade": null,
-     "score": null,
+     "grade": "A",
+     "score": "100",
      "count": 0
     }
    }
@@ -2786,25 +2786,25 @@
    "stars": 119403,
    "status": "assessed",
    "commit": "8d9ecc1f5521fe7d223cde782aaa4005695e2671",
-   "ci_attested": false,
+   "ci_attested": true,
    "component_timeouts": {},
-   "scanned_at": "2026-12-11T07:40:03.554429+00:00",
-   "rubric": "project-security-v3",
+   "scanned_at": "2026-12-15T07:40:21.386944+00:00",
+   "rubric": "project-security-v4",
    "overall": {
-    "grade": null,
-    "score": null,
+    "grade": "B",
+    "score": "91.87540885071559526964416299",
     "count": null,
-    "provisional": false
+    "provisional": true
    },
    "categories": {
     "dependency": {
-     "grade": null,
-     "score": null,
+     "grade": "A",
+     "score": "100",
      "count": 0
     },
     "iac": {
-     "grade": null,
-     "score": null,
+     "grade": "B",
+     "score": "84.58578643762690495119831127579030192143",
      "count": 2
     },
     "license": {
@@ -2813,18 +2813,18 @@
      "count": 0
     },
     "remediation": {
-     "grade": null,
-     "score": null,
+     "grade": "A",
+     "score": "100",
      "count": 0
     },
     "sast": {
-     "grade": null,
-     "score": null,
+     "grade": "C",
+     "score": "75.00000000000000000000000000000000000002",
      "count": 9
     },
     "secrets": {
-     "grade": null,
-     "score": null,
+     "grade": "A",
+     "score": "100",
      "count": 0
     }
    }
@@ -2843,25 +2843,25 @@
    "stars": 114495,
    "status": "assessed",
    "commit": "86098128c0b4f24f0e2aa2994de830614b474227",
-   "ci_attested": false,
+   "ci_attested": true,
    "component_timeouts": {},
-   "scanned_at": "2026-12-11T07:56:33.484479+00:00",
-   "rubric": "project-security-v3",
+   "scanned_at": "2026-12-15T07:53:31.458382+00:00",
+   "rubric": "project-security-v4",
    "overall": {
-    "grade": null,
-    "score": null,
+    "grade": "A",
+    "score": "98.88888888888888888888888889",
     "count": null,
-    "provisional": false
+    "provisional": true
    },
    "categories": {
     "dependency": {
-     "grade": null,
-     "score": null,
+     "grade": "A",
+     "score": "100",
      "count": 0
     },
     "iac": {
-     "grade": null,
-     "score": null,
+     "grade": "A",
+     "score": "100",
      "count": 0
     },
     "license": {
@@ -2870,18 +2870,18 @@
      "count": 0
     },
     "remediation": {
-     "grade": null,
-     "score": null,
+     "grade": "A",
+     "score": "100",
      "count": 0
     },
     "sast": {
-     "grade": null,
-     "score": null,
+     "grade": "A",
+     "score": "95.00000000000000000000000000000000000000",
      "count": 16
     },
     "secrets": {
-     "grade": null,
-     "score": null,
+     "grade": "A",
+     "score": "100",
      "count": 0
     }
    }
@@ -2893,15 +2893,15 @@
    "stars": 114116,
    "status": "assessed",
    "commit": "7b634fc81455388e8ac4c2f7fbf79b20e16b94a8",
-   "ci_attested": false,
+   "ci_attested": true,
    "component_timeouts": {},
-   "scanned_at": "2026-12-11T08:00:28.203078+00:00",
-   "rubric": "project-security-v3",
+   "scanned_at": "2026-12-15T07:55:48.657931+00:00",
+   "rubric": "project-security-v4",
    "overall": {
-    "grade": null,
-    "score": null,
+    "grade": "A",
+    "score": "98.20027482694952629424411864",
     "count": null,
-    "provisional": false
+    "provisional": true
    },
    "categories": {
     "dependency": {
@@ -2910,8 +2910,8 @@
      "count": 0
     },
     "iac": {
-     "grade": null,
-     "score": null,
+     "grade": "A",
+     "score": "98.26794919243112270647255365849412763306",
      "count": 3
     },
     "license": {
@@ -2920,18 +2920,18 @@
      "count": 0
     },
     "remediation": {
-     "grade": null,
-     "score": null,
+     "grade": "A",
+     "score": "100",
      "count": 0
     },
     "sast": {
-     "grade": null,
-     "score": null,
+     "grade": "A",
+     "score": "95",
      "count": 1
     },
     "secrets": {
-     "grade": null,
-     "score": null,
+     "grade": "A",
+     "score": "100",
      "count": 0
     }
    }
@@ -2950,25 +2950,25 @@
    "stars": 112269,
    "status": "assessed",
    "commit": "4d01c6b0969d29b6b512e910e7a379aa6262cf06",
-   "ci_attested": false,
+   "ci_attested": true,
    "component_timeouts": {},
-   "scanned_at": "2026-12-11T08:06:50.787040+00:00",
-   "rubric": "project-security-v3",
+   "scanned_at": "2026-12-15T08:04:31.173962+00:00",
+   "rubric": "project-security-v4",
    "overall": {
-    "grade": null,
-    "score": null,
+    "grade": "A",
+    "score": "100",
     "count": null,
-    "provisional": false
+    "provisional": true
    },
    "categories": {
     "dependency": {
-     "grade": null,
-     "score": null,
+     "grade": "A",
+     "score": "100",
      "count": 0
     },
     "iac": {
-     "grade": null,
-     "score": null,
+     "grade": "A",
+     "score": "100",
      "count": 0
     },
     "license": {
@@ -2977,18 +2977,18 @@
      "count": 0
     },
     "remediation": {
-     "grade": null,
-     "score": null,
+     "grade": "A",
+     "score": "100",
      "count": 0
     },
     "sast": {
-     "grade": null,
-     "score": null,
+     "grade": "A",
+     "score": "100",
      "count": 0
     },
     "secrets": {
-     "grade": null,
-     "score": null,
+     "grade": "A",
+     "score": "100",
      "count": 0
     }
    }
@@ -3036,25 +3036,30 @@
    "stars": 109718,
    "status": "assessed",
    "commit": "2343e724bfd1b93a3867ac35316e0ce8b892fb44",
-   "ci_attested": false,
-   "component_timeouts": {},
-   "scanned_at": "2026-12-11T13:18:18.305159+00:00",
-   "rubric": "project-security-v3",
+   "ci_attested": true,
+   "component_timeouts": {
+    "gitleaks": 1800,
+    "semgrep": 1800,
+    "kics": 1800,
+    "grype": 1800
+   },
+   "scanned_at": "2026-12-15T09:00:22.677823+00:00",
+   "rubric": "project-security-v4",
    "overall": {
-    "grade": null,
-    "score": null,
+    "grade": "A",
+    "score": "100",
     "count": null,
-    "provisional": false
+    "provisional": true
    },
    "categories": {
     "dependency": {
-     "grade": null,
-     "score": null,
+     "grade": "A",
+     "score": "100",
      "count": 0
     },
     "iac": {
-     "grade": null,
-     "score": null,
+     "grade": "A",
+     "score": "100",
      "count": 0
     },
     "license": {
@@ -3063,18 +3068,18 @@
      "count": 0
     },
     "remediation": {
-     "grade": null,
-     "score": null,
+     "grade": "A",
+     "score": "100",
      "count": 0
     },
     "sast": {
-     "grade": null,
-     "score": null,
+     "grade": "A",
+     "score": "100",
      "count": 0
     },
     "secrets": {
-     "grade": null,
-     "score": null,
+     "grade": "A",
+     "score": "100",
      "count": 0
     }
    }
@@ -3128,25 +3133,30 @@
    "stars": 105809,
    "status": "assessed",
    "commit": "dc3d60c29d5483d9ea99cf261bbd6203516a2ba7",
-   "ci_attested": false,
-   "component_timeouts": {},
-   "scanned_at": "2026-12-11T13:33:02.424794+00:00",
-   "rubric": "project-security-v3",
+   "ci_attested": true,
+   "component_timeouts": {
+    "gitleaks": 1800,
+    "semgrep": 1800,
+    "kics": 1800,
+    "grype": 1800
+   },
+   "scanned_at": "2026-12-15T09:15:28.244081+00:00",
+   "rubric": "project-security-v4",
    "overall": {
-    "grade": null,
-    "score": null,
+    "grade": "A",
+    "score": "99.000000000000000000000000",
     "count": null,
-    "provisional": false
+    "provisional": true
    },
    "categories": {
     "dependency": {
-     "grade": null,
-     "score": null,
+     "grade": "A",
+     "score": "100",
      "count": 0
     },
     "iac": {
-     "grade": null,
-     "score": null,
+     "grade": "A",
+     "score": "94.00000000000000000000000000000000000000",
      "count": 4
     },
     "license": {
@@ -3155,18 +3165,18 @@
      "count": 0
     },
     "remediation": {
-     "grade": null,
-     "score": null,
+     "grade": "A",
+     "score": "100",
      "count": 0
     },
     "sast": {
-     "grade": null,
-     "score": null,
+     "grade": "A",
+     "score": "100",
      "count": 0
     },
     "secrets": {
-     "grade": null,
-     "score": null,
+     "grade": "A",
+     "score": "100",
      "count": 0
     }
    }
@@ -3192,15 +3202,20 @@
    "stars": 105016,
    "status": "assessed",
    "commit": "9b4e9788e4a3a731f7567338ed15d3ec549ce03b",
-   "ci_attested": false,
-   "component_timeouts": {},
-   "scanned_at": "2026-12-11T13:37:49.753785+00:00",
-   "rubric": "project-security-v3",
+   "ci_attested": true,
+   "component_timeouts": {
+    "gitleaks": 1800,
+    "semgrep": 1800,
+    "kics": 1800,
+    "grype": 1800
+   },
+   "scanned_at": "2026-12-15T09:20:12.970795+00:00",
+   "rubric": "project-security-v4",
    "overall": {
-    "grade": null,
-    "score": null,
+    "grade": "A",
+    "score": "100.000000000000000000000000",
     "count": null,
-    "provisional": false
+    "provisional": true
    },
    "categories": {
     "dependency": {
@@ -3209,8 +3224,8 @@
      "count": 0
     },
     "iac": {
-     "grade": null,
-     "score": null,
+     "grade": "A",
+     "score": "100",
      "count": 0
     },
     "license": {
@@ -3219,18 +3234,18 @@
      "count": 0
     },
     "remediation": {
-     "grade": null,
-     "score": null,
+     "grade": "A",
+     "score": "100",
      "count": 0
     },
     "sast": {
-     "grade": null,
-     "score": null,
+     "grade": "A",
+     "score": "100.0000000000000000000000000000000000000",
      "count": 16
     },
     "secrets": {
-     "grade": null,
-     "score": null,
+     "grade": "A",
+     "score": "100",
      "count": 0
     }
    }
@@ -3242,15 +3257,20 @@
    "stars": 104684,
    "status": "assessed",
    "commit": "58c1b9af7900a9489c340bca39ef94a9a62314b1",
-   "ci_attested": false,
-   "component_timeouts": {},
-   "scanned_at": "2026-12-11T13:39:30.108738+00:00",
-   "rubric": "project-security-v3",
+   "ci_attested": true,
+   "component_timeouts": {
+    "gitleaks": 1800,
+    "semgrep": 1800,
+    "kics": 1800,
+    "grype": 1800
+   },
+   "scanned_at": "2026-12-15T09:21:50.197231+00:00",
+   "rubric": "project-security-v4",
    "overall": {
-    "grade": null,
-    "score": null,
+    "grade": "A",
+    "score": "96.92857142857142857142857143",
     "count": null,
-    "provisional": false
+    "provisional": true
    },
    "categories": {
     "dependency": {
@@ -3259,8 +3279,8 @@
      "count": 0
     },
     "iac": {
-     "grade": null,
-     "score": null,
+     "grade": "A",
+     "score": "99",
      "count": 1
     },
     "license": {
@@ -3269,18 +3289,18 @@
      "count": 0
     },
     "remediation": {
-     "grade": null,
-     "score": null,
+     "grade": "A",
+     "score": "100",
      "count": 0
     },
     "sast": {
-     "grade": null,
-     "score": null,
+     "grade": "A",
+     "score": "90.00000000000000000000000000000000000000",
      "count": 4
     },
     "secrets": {
-     "grade": null,
-     "score": null,
+     "grade": "A",
+     "score": "100",
      "count": 0
     }
    }
@@ -3327,15 +3347,20 @@
    "stars": 101938,
    "status": "assessed",
    "commit": "228791fb499afffb54b46200aca536f79142f117",
-   "ci_attested": false,
-   "component_timeouts": {},
-   "scanned_at": "2026-12-11T14:00:30.172965+00:00",
-   "rubric": "project-security-v3",
+   "ci_attested": true,
+   "component_timeouts": {
+    "gitleaks": 1800,
+    "semgrep": 1800,
+    "kics": 1800,
+    "grype": 1800
+   },
+   "scanned_at": "2026-12-15T09:45:54.045841+00:00",
+   "rubric": "project-security-v4",
    "overall": {
-    "grade": null,
-    "score": null,
+    "grade": "A",
+    "score": "95.71428571428571428571428571",
     "count": null,
-    "provisional": false
+    "provisional": true
    },
    "categories": {
     "dependency": {
@@ -3344,8 +3369,8 @@
      "count": 0
     },
     "iac": {
-     "grade": null,
-     "score": null,
+     "grade": "A",
+     "score": "100",
      "count": 0
     },
     "license": {
@@ -3354,18 +3379,18 @@
      "count": 0
     },
     "remediation": {
-     "grade": null,
-     "score": null,
+     "grade": "A",
+     "score": "100",
      "count": 0
     },
     "sast": {
-     "grade": null,
-     "score": null,
+     "grade": "B",
+     "score": "85.00000000000000000000000000000000000000",
      "count": 12
     },
     "secrets": {
-     "grade": null,
-     "score": null,
+     "grade": "A",
+     "score": "100",
      "count": 0
     }
    }
@@ -3384,25 +3409,30 @@
    "stars": 100704,
    "status": "assessed",
    "commit": "e47b7c483b27475f48a01c3a176b724dbfb6d2de",
-   "ci_attested": false,
-   "component_timeouts": {},
-   "scanned_at": "2026-12-11T14:04:20.357710+00:00",
-   "rubric": "project-security-v3",
+   "ci_attested": true,
+   "component_timeouts": {
+    "gitleaks": 1800,
+    "semgrep": 1800,
+    "kics": 1800,
+    "grype": 1800
+   },
+   "scanned_at": "2026-12-15T09:47:50.431457+00:00",
+   "rubric": "project-security-v4",
    "overall": {
-    "grade": null,
-    "score": null,
+    "grade": "A",
+    "score": "100",
     "count": null,
-    "provisional": false
+    "provisional": true
    },
    "categories": {
     "dependency": {
-     "grade": null,
-     "score": null,
+     "grade": "A",
+     "score": "100",
      "count": 0
     },
     "iac": {
-     "grade": null,
-     "score": null,
+     "grade": "A",
+     "score": "100",
      "count": 0
     },
     "license": {
@@ -3411,18 +3441,18 @@
      "count": 0
     },
     "remediation": {
-     "grade": null,
-     "score": null,
+     "grade": "A",
+     "score": "100",
      "count": 0
     },
     "sast": {
-     "grade": null,
-     "score": null,
+     "grade": "A",
+     "score": "100",
      "count": 0
     },
     "secrets": {
-     "grade": null,
-     "score": null,
+     "grade": "A",
+     "score": "100",
      "count": 0
     }
    }
@@ -3441,15 +3471,20 @@
    "stars": 100289,
    "status": "assessed",
    "commit": "e668010778568641babef2cc40be4703ae6916d6",
-   "ci_attested": false,
-   "component_timeouts": {},
-   "scanned_at": "2026-12-11T14:07:31.800573+00:00",
-   "rubric": "project-security-v3",
+   "ci_attested": true,
+   "component_timeouts": {
+    "gitleaks": 1800,
+    "semgrep": 1800,
+    "kics": 1800,
+    "grype": 1800
+   },
+   "scanned_at": "2026-12-15T09:49:15.166085+00:00",
+   "rubric": "project-security-v4",
    "overall": {
-    "grade": null,
-    "score": null,
+    "grade": "B",
+    "score": "94.81950629038705813411151139",
     "count": null,
-    "provisional": false
+    "provisional": true
    },
    "categories": {
     "dependency": {
@@ -3458,8 +3493,8 @@
      "count": 0
     },
     "iac": {
-     "grade": null,
-     "score": null,
+     "grade": "A",
+     "score": "98.58578643762690495119831127579030192143",
      "count": 2
     },
     "license": {
@@ -3468,18 +3503,18 @@
      "count": 0
     },
     "remediation": {
-     "grade": null,
-     "score": null,
+     "grade": "A",
+     "score": "100",
      "count": 0
     },
     "sast": {
-     "grade": null,
-     "score": null,
+     "grade": "B",
+     "score": "82.92893218813452475599155637895150960715",
      "count": 2
     },
     "secrets": {
-     "grade": null,
-     "score": null,
+     "grade": "A",
+     "score": "100",
      "count": 0
     }
    }
@@ -3498,25 +3533,30 @@
    "stars": 99446,
    "status": "assessed",
    "commit": "d021758deb8b3f4454b111c03caee6b6b2aa0740",
-   "ci_attested": false,
-   "component_timeouts": {},
-   "scanned_at": "2026-12-11T14:13:40.019870+00:00",
-   "rubric": "project-security-v3",
+   "ci_attested": true,
+   "component_timeouts": {
+    "gitleaks": 1800,
+    "semgrep": 1800,
+    "kics": 1800,
+    "grype": 1800
+   },
+   "scanned_at": "2026-12-15T09:53:17.282682+00:00",
+   "rubric": "project-security-v4",
    "overall": {
-    "grade": null,
-    "score": null,
+    "grade": "B",
+    "score": "94.4684143058375665582184695",
     "count": null,
-    "provisional": false
+    "provisional": true
    },
    "categories": {
     "dependency": {
-     "grade": null,
-     "score": null,
+     "grade": "A",
+     "score": "100",
      "count": 0
     },
     "iac": {
-     "grade": null,
-     "score": null,
+     "grade": "A",
+     "score": "99",
      "count": 1
     },
     "license": {
@@ -3525,18 +3565,18 @@
      "count": 0
     },
     "remediation": {
-     "grade": null,
-     "score": null,
+     "grade": "A",
+     "score": "100",
      "count": 0
     },
     "sast": {
-     "grade": null,
-     "score": null,
+     "grade": "C",
+     "score": "75.85786437626904951198311275790301921430",
      "count": 5
     },
     "secrets": {
-     "grade": null,
-     "score": null,
+     "grade": "A",
+     "score": "100",
      "count": 0
     }
    }
@@ -3548,15 +3588,20 @@
    "stars": 99241,
    "status": "assessed",
    "commit": "4a74dde2ee972de7f58548ac6f8b626ffc19f002",
-   "ci_attested": false,
-   "component_timeouts": {},
-   "scanned_at": "2026-12-11T14:15:15.900027+00:00",
-   "rubric": "project-security-v3",
+   "ci_attested": true,
+   "component_timeouts": {
+    "gitleaks": 1800,
+    "semgrep": 1800,
+    "kics": 1800,
+    "grype": 1800
+   },
+   "scanned_at": "2026-12-15T09:53:43.503483+00:00",
+   "rubric": "project-security-v4",
    "overall": {
-    "grade": null,
-    "score": null,
+    "grade": "B",
+    "score": "86.00291575552469658172980529",
     "count": null,
-    "provisional": false
+    "provisional": true
    },
    "categories": {
     "dependency": {
@@ -3565,8 +3610,8 @@
      "count": 0
     },
     "iac": {
-     "grade": null,
-     "score": null,
+     "grade": "A",
+     "score": "100",
      "count": 0
     },
     "license": {
@@ -3575,18 +3620,18 @@
      "count": 0
     },
     "remediation": {
-     "grade": null,
-     "score": null,
+     "grade": "A",
+     "score": "100",
      "count": 0
     },
     "sast": {
-     "grade": null,
-     "score": null,
+     "grade": "F",
+     "score": "51.01020514433643803605431850588217216066",
      "count": 96
     },
     "secrets": {
-     "grade": null,
-     "score": null,
+     "grade": "A",
+     "score": "100",
      "count": 0
     }
    }
@@ -3598,25 +3643,30 @@
    "stars": 99043,
    "status": "assessed",
    "commit": "f4bde9c689032d677b600f3c1dcf5d32f2c12ac6",
-   "ci_attested": false,
-   "component_timeouts": {},
-   "scanned_at": "2026-12-11T14:16:44.400095+00:00",
-   "rubric": "project-security-v3",
+   "ci_attested": true,
+   "component_timeouts": {
+    "gitleaks": 1800,
+    "semgrep": 1800,
+    "kics": 1800,
+    "grype": 1800
+   },
+   "scanned_at": "2026-12-15T09:53:59.225767+00:00",
+   "rubric": "project-security-v4",
    "overall": {
-    "grade": null,
-    "score": null,
+    "grade": "A",
+    "score": "100",
     "count": null,
-    "provisional": false
+    "provisional": true
    },
    "categories": {
     "dependency": {
-     "grade": null,
-     "score": null,
+     "grade": "A",
+     "score": "100",
      "count": 0
     },
     "iac": {
-     "grade": null,
-     "score": null,
+     "grade": "A",
+     "score": "100",
      "count": 0
     },
     "license": {
@@ -3625,18 +3675,18 @@
      "count": 0
     },
     "remediation": {
-     "grade": null,
-     "score": null,
+     "grade": "A",
+     "score": "100",
      "count": 0
     },
     "sast": {
-     "grade": null,
-     "score": null,
+     "grade": "A",
+     "score": "100",
      "count": 0
     },
     "secrets": {
-     "grade": null,
-     "score": null,
+     "grade": "A",
+     "score": "100",
      "count": 0
     }
    }
@@ -3648,25 +3698,30 @@
    "stars": 98888,
    "status": "assessed",
    "commit": "9e8dd00f10b881babc273d66949b7ffa0e310097",
-   "ci_attested": false,
-   "component_timeouts": {},
-   "scanned_at": "2026-12-11T14:18:12.205310+00:00",
-   "rubric": "project-security-v3",
+   "ci_attested": true,
+   "component_timeouts": {
+    "gitleaks": 1800,
+    "semgrep": 1800,
+    "kics": 1800,
+    "grype": 1800
+   },
+   "scanned_at": "2026-12-15T09:54:14.188017+00:00",
+   "rubric": "project-security-v4",
    "overall": {
-    "grade": null,
-    "score": null,
+    "grade": "A",
+    "score": "100",
     "count": null,
-    "provisional": false
+    "provisional": true
    },
    "categories": {
     "dependency": {
-     "grade": null,
-     "score": null,
+     "grade": "A",
+     "score": "100",
      "count": 0
     },
     "iac": {
-     "grade": null,
-     "score": null,
+     "grade": "A",
+     "score": "100",
      "count": 0
     },
     "license": {
@@ -3675,18 +3730,18 @@
      "count": 0
     },
     "remediation": {
-     "grade": null,
-     "score": null,
+     "grade": "A",
+     "score": "100",
      "count": 0
     },
     "sast": {
-     "grade": null,
-     "score": null,
+     "grade": "A",
+     "score": "100",
      "count": 0
     },
     "secrets": {
-     "grade": null,
-     "score": null,
+     "grade": "A",
+     "score": "100",
      "count": 0
     }
    }
@@ -3719,25 +3774,30 @@
    "stars": 98188,
    "status": "assessed",
    "commit": "c7e7e1d884d3bb241ea6448f72a989434c2a35ec",
-   "ci_attested": false,
-   "component_timeouts": {},
-   "scanned_at": "2026-12-11T14:35:07.807033+00:00",
-   "rubric": "project-security-v3",
+   "ci_attested": true,
+   "component_timeouts": {
+    "gitleaks": 1800,
+    "semgrep": 1800,
+    "kics": 1800,
+    "grype": 1800
+   },
+   "scanned_at": "2026-12-15T10:08:02.595335+00:00",
+   "rubric": "project-security-v4",
    "overall": {
-    "grade": null,
-    "score": null,
+    "grade": "B",
+    "score": "87.61763197673951803600642296",
     "count": null,
-    "provisional": false
+    "provisional": true
    },
    "categories": {
     "dependency": {
-     "grade": null,
-     "score": null,
+     "grade": "A",
+     "score": "100",
      "count": 0
     },
     "iac": {
-     "grade": null,
-     "score": null,
+     "grade": "C",
+     "score": "74.69558671610067017998421921347030068059",
      "count": 10
     },
     "license": {
@@ -3746,18 +3806,18 @@
      "count": 0
     },
     "remediation": {
-     "grade": null,
-     "score": null,
+     "grade": "A",
+     "score": "100",
      "count": 0
     },
     "sast": {
-     "grade": null,
-     "score": null,
+     "grade": "D",
+     "score": "63.25765385825232852704073887941162912050",
      "count": 6
     },
     "secrets": {
-     "grade": null,
-     "score": null,
+     "grade": "A",
+     "score": "100",
      "count": 0
     }
    }
@@ -3769,25 +3829,30 @@
    "stars": 97593,
    "status": "assessed",
    "commit": "fafa083a4fb274bba9cabde0b6e2f50ba6da0622",
-   "ci_attested": false,
-   "component_timeouts": {},
-   "scanned_at": "2026-12-11T14:36:38.989630+00:00",
-   "rubric": "project-security-v3",
+   "ci_attested": true,
+   "component_timeouts": {
+    "gitleaks": 1800,
+    "semgrep": 1800,
+    "kics": 1800,
+    "grype": 1800
+   },
+   "scanned_at": "2026-12-15T10:08:23.992114+00:00",
+   "rubric": "project-security-v4",
    "overall": {
-    "grade": null,
-    "score": null,
+    "grade": "B",
+    "score": "90.891876707865395029431869",
     "count": null,
-    "provisional": false
+    "provisional": true
    },
    "categories": {
     "dependency": {
-     "grade": null,
-     "score": null,
+     "grade": "A",
+     "score": "100",
      "count": 0
     },
     "iac": {
-     "grade": null,
-     "score": null,
+     "grade": "A",
+     "score": "99",
      "count": 1
     },
     "license": {
@@ -3796,18 +3861,18 @@
      "count": 0
     },
     "remediation": {
-     "grade": null,
-     "score": null,
+     "grade": "A",
+     "score": "100",
      "count": 0
     },
     "sast": {
-     "grade": null,
-     "score": null,
+     "grade": "F",
+     "score": "59.76344518539427763244341052062453677858",
      "count": 49
     },
     "secrets": {
-     "grade": null,
-     "score": null,
+     "grade": "A",
+     "score": "100",
      "count": 0
     }
    }
@@ -3854,25 +3919,30 @@
    "stars": 96324,
    "status": "assessed",
    "commit": "e3d13f40dadc60c6f717389b26ab9a6de9914919",
-   "ci_attested": false,
-   "component_timeouts": {},
-   "scanned_at": "2026-12-11T15:11:56.089617+00:00",
-   "rubric": "project-security-v3",
+   "ci_attested": true,
+   "component_timeouts": {
+    "gitleaks": 1800,
+    "semgrep": 1800,
+    "kics": 1800,
+    "grype": 1800
+   },
+   "scanned_at": "2026-12-15T10:38:51.610332+00:00",
+   "rubric": "project-security-v4",
    "overall": {
-    "grade": null,
-    "score": null,
+    "grade": "C",
+    "score": "67.08942863595880790458966508",
     "count": null,
-    "provisional": false
+    "provisional": true
    },
    "categories": {
     "dependency": {
-     "grade": null,
-     "score": null,
+     "grade": "A",
+     "score": "100",
      "count": 0
     },
     "iac": {
-     "grade": null,
-     "score": null,
+     "grade": "F",
+     "score": "35.86990514908618076087132377880994451976",
      "count": 53
     },
     "license": {
@@ -3881,18 +3951,18 @@
      "count": 0
     },
     "remediation": {
-     "grade": null,
-     "score": null,
+     "grade": "A",
+     "score": "100",
      "count": 0
     },
     "sast": {
-     "grade": null,
-     "score": null,
+     "grade": "F",
+     "score": "0",
      "count": 285
     },
     "secrets": {
-     "grade": null,
-     "score": null,
+     "grade": "A",
+     "score": "100",
      "count": 0
     }
    }
@@ -3911,15 +3981,20 @@
    "stars": 96167,
    "status": "assessed",
    "commit": "772c02e7e29f686adeb863a6424ad34d119bc8bc",
-   "ci_attested": false,
-   "component_timeouts": {},
-   "scanned_at": "2026-12-11T15:15:00.844846+00:00",
-   "rubric": "project-security-v3",
+   "ci_attested": true,
+   "component_timeouts": {
+    "gitleaks": 1800,
+    "semgrep": 1800,
+    "kics": 1800,
+    "grype": 1800
+   },
+   "scanned_at": "2026-12-15T10:39:33.096755+00:00",
+   "rubric": "project-security-v4",
    "overall": {
-    "grade": null,
-    "score": null,
+    "grade": "B",
+    "score": "90.1138057616352380763603224",
     "count": null,
-    "provisional": false
+    "provisional": true
    },
    "categories": {
     "dependency": {
@@ -3928,8 +4003,8 @@
      "count": 0
     },
     "iac": {
-     "grade": null,
-     "score": null,
+     "grade": "A",
+     "score": "98.58578643762690495119831127579030192143",
      "count": 2
     },
     "license": {
@@ -3938,18 +4013,18 @@
      "count": 0
     },
     "remediation": {
-     "grade": null,
-     "score": null,
+     "grade": "A",
+     "score": "100",
      "count": 0
     },
     "sast": {
-     "grade": null,
-     "score": null,
+     "grade": "D",
+     "score": "66.45898033750315455386239496903085646842",
      "count": 45
     },
     "secrets": {
-     "grade": null,
-     "score": null,
+     "grade": "A",
+     "score": "100",
      "count": 0
     }
    }
@@ -3989,15 +4064,20 @@
    "stars": 94918,
    "status": "assessed",
    "commit": "4cabb204f240240bea319605a5ffa46ded728001",
-   "ci_attested": false,
-   "component_timeouts": {},
-   "scanned_at": "2026-12-11T15:25:05.433395+00:00",
-   "rubric": "project-security-v3",
+   "ci_attested": true,
+   "component_timeouts": {
+    "gitleaks": 1800,
+    "semgrep": 1800,
+    "kics": 1800,
+    "grype": 1800
+   },
+   "scanned_at": "2026-12-15T10:44:59.426642+00:00",
+   "rubric": "project-security-v4",
    "overall": {
-    "grade": null,
-    "score": null,
+    "grade": "B",
+    "score": "85.58833282252216384352466517",
     "count": null,
-    "provisional": false
+    "provisional": true
    },
    "categories": {
     "dependency": {
@@ -4006,8 +4086,8 @@
      "count": 0
     },
     "iac": {
-     "grade": null,
-     "score": null,
+     "grade": "C",
+     "score": "73.47790601311906578682516042248672625430",
      "count": 15
     },
     "license": {
@@ -4016,18 +4096,18 @@
      "count": 0
     },
     "remediation": {
-     "grade": null,
-     "score": null,
+     "grade": "A",
+     "score": "100",
      "count": 0
     },
     "sast": {
-     "grade": null,
-     "score": null,
+     "grade": "D",
+     "score": "69.45073536898827411221745781674497420204",
      "count": 7
     },
     "secrets": {
-     "grade": null,
-     "score": null,
+     "grade": "A",
+     "score": "100",
      "count": 0
     }
    }
@@ -4039,25 +4119,30 @@
    "stars": 94671,
    "status": "assessed",
    "commit": "5311f64b03fc0c2450ab17a45ee9818669c8b9b5",
-   "ci_attested": false,
-   "component_timeouts": {},
-   "scanned_at": "2026-12-11T15:26:33.132235+00:00",
-   "rubric": "project-security-v3",
+   "ci_attested": true,
+   "component_timeouts": {
+    "gitleaks": 1800,
+    "semgrep": 1800,
+    "kics": 1800,
+    "grype": 1800
+   },
+   "scanned_at": "2026-12-15T10:45:14.498407+00:00",
+   "rubric": "project-security-v4",
    "overall": {
-    "grade": null,
-    "score": null,
+    "grade": "A",
+    "score": "100",
     "count": null,
-    "provisional": false
+    "provisional": true
    },
    "categories": {
     "dependency": {
-     "grade": null,
-     "score": null,
+     "grade": "A",
+     "score": "100",
      "count": 0
     },
     "iac": {
-     "grade": null,
-     "score": null,
+     "grade": "A",
+     "score": "100",
      "count": 0
     },
     "license": {
@@ -4066,18 +4151,18 @@
      "count": 0
     },
     "remediation": {
-     "grade": null,
-     "score": null,
+     "grade": "A",
+     "score": "100",
      "count": 0
     },
     "sast": {
-     "grade": null,
-     "score": null,
+     "grade": "A",
+     "score": "100",
      "count": 0
     },
     "secrets": {
-     "grade": null,
-     "score": null,
+     "grade": "A",
+     "score": "100",
      "count": 0
     }
    }
@@ -4125,25 +4210,30 @@
    "stars": 92741,
    "status": "assessed",
    "commit": "05bede7b2a785205f7667f83f91272f7320d06b8",
-   "ci_attested": false,
-   "component_timeouts": {},
-   "scanned_at": "2026-12-11T15:44:37.878399+00:00",
-   "rubric": "project-security-v3",
+   "ci_attested": true,
+   "component_timeouts": {
+    "gitleaks": 1800,
+    "semgrep": 1800,
+    "kics": 1800,
+    "grype": 1800
+   },
+   "scanned_at": "2026-12-15T10:52:13.638374+00:00",
+   "rubric": "project-security-v4",
    "overall": {
-    "grade": null,
-    "score": null,
+    "grade": "B",
+    "score": "91.33460035163556600986191438",
     "count": null,
-    "provisional": false
+    "provisional": true
    },
    "categories": {
     "dependency": {
-     "grade": null,
-     "score": null,
+     "grade": "A",
+     "score": "100",
      "count": 0
     },
     "iac": {
-     "grade": null,
-     "score": null,
+     "grade": "B",
+     "score": "84.58578643762690495119831127579030192143",
      "count": 2
     },
     "license": {
@@ -4152,18 +4242,18 @@
      "count": 0
     },
     "remediation": {
-     "grade": null,
-     "score": null,
+     "grade": "A",
+     "score": "100",
      "count": 0
     },
     "sast": {
-     "grade": null,
-     "score": null,
+     "grade": "C",
+     "score": "72.56636175413986833097988125062449836290",
      "count": 28
     },
     "secrets": {
-     "grade": null,
-     "score": null,
+     "grade": "A",
+     "score": "100",
      "count": 0
     }
    }
@@ -4189,15 +4279,20 @@
    "stars": 92317,
    "status": "assessed",
    "commit": "f7305759152e612c4f77bc373b04f2a700669741",
-   "ci_attested": false,
-   "component_timeouts": {},
-   "scanned_at": "2026-12-11T15:54:50.238917+00:00",
-   "rubric": "project-security-v3",
+   "ci_attested": true,
+   "component_timeouts": {
+    "gitleaks": 1800,
+    "semgrep": 1800,
+    "kics": 1800,
+    "grype": 1800
+   },
+   "scanned_at": "2026-12-15T11:00:08.799795+00:00",
+   "rubric": "project-security-v4",
    "overall": {
-    "grade": null,
-    "score": null,
+    "grade": "A",
+    "score": "97.76540919660986421599758754",
     "count": null,
-    "provisional": false
+    "provisional": true
    },
    "categories": {
     "dependency": {
@@ -4206,8 +4301,8 @@
      "count": 0
     },
     "iac": {
-     "grade": null,
-     "score": null,
+     "grade": "A",
+     "score": "99",
      "count": 1
     },
     "license": {
@@ -4216,18 +4311,18 @@
      "count": 0
     },
     "remediation": {
-     "grade": null,
-     "score": null,
+     "grade": "A",
+     "score": "100",
      "count": 0
     },
     "sast": {
-     "grade": null,
-     "score": null,
+     "grade": "A",
+     "score": "92.92893218813452475599155637895150960715",
      "count": 2
     },
     "secrets": {
-     "grade": null,
-     "score": null,
+     "grade": "A",
+     "score": "100",
      "count": 0
     }
    }
@@ -4239,25 +4334,30 @@
    "stars": 92087,
    "status": "assessed",
    "commit": "0cf78561f1d51c84a21b2190626b21116d5c68bb",
-   "ci_attested": false,
-   "component_timeouts": {},
-   "scanned_at": "2026-12-11T15:56:23.122933+00:00",
-   "rubric": "project-security-v3",
+   "ci_attested": true,
+   "component_timeouts": {
+    "gitleaks": 1800,
+    "semgrep": 1800,
+    "kics": 1800,
+    "grype": 1800
+   },
+   "scanned_at": "2026-12-15T11:00:24.132460+00:00",
+   "rubric": "project-security-v4",
    "overall": {
-    "grade": null,
-    "score": null,
+    "grade": "A",
+    "score": "100",
     "count": null,
-    "provisional": false
+    "provisional": true
    },
    "categories": {
     "dependency": {
-     "grade": null,
-     "score": null,
+     "grade": "A",
+     "score": "100",
      "count": 0
     },
     "iac": {
-     "grade": null,
-     "score": null,
+     "grade": "A",
+     "score": "100",
      "count": 0
     },
     "license": {
@@ -4266,18 +4366,18 @@
      "count": 0
     },
     "remediation": {
-     "grade": null,
-     "score": null,
+     "grade": "A",
+     "score": "100",
      "count": 0
     },
     "sast": {
-     "grade": null,
-     "score": null,
+     "grade": "A",
+     "score": "100",
      "count": 0
     },
     "secrets": {
-     "grade": null,
-     "score": null,
+     "grade": "A",
+     "score": "100",
      "count": 0
     }
    }
@@ -4303,15 +4403,20 @@
    "stars": 91675,
    "status": "assessed",
    "commit": "b28380a4710c5ec9638ec037d4168e288f334cba",
-   "ci_attested": false,
-   "component_timeouts": {},
-   "scanned_at": "2026-12-11T16:06:08.589841+00:00",
-   "rubric": "project-security-v3",
+   "ci_attested": true,
+   "component_timeouts": {
+    "gitleaks": 1800,
+    "semgrep": 1800,
+    "kics": 1800,
+    "grype": 1800
+   },
+   "scanned_at": "2026-12-15T11:07:13.786253+00:00",
+   "rubric": "project-security-v4",
    "overall": {
-    "grade": null,
-    "score": null,
+    "grade": "A",
+    "score": "96.50072893888117414543245133",
     "count": null,
-    "provisional": false
+    "provisional": true
    },
    "categories": {
     "dependency": {
@@ -4320,8 +4425,8 @@
      "count": 0
     },
     "iac": {
-     "grade": null,
-     "score": null,
+     "grade": "A",
+     "score": "100",
      "count": 0
     },
     "license": {
@@ -4330,18 +4435,18 @@
      "count": 0
     },
     "remediation": {
-     "grade": null,
-     "score": null,
+     "grade": "A",
+     "score": "100",
      "count": 0
     },
     "sast": {
-     "grade": null,
-     "score": null,
+     "grade": "B",
+     "score": "87.75255128608410950901357962647054304018",
      "count": 6
     },
     "secrets": {
-     "grade": null,
-     "score": null,
+     "grade": "A",
+     "score": "100",
      "count": 0
     }
    }
@@ -4381,15 +4486,20 @@
    "stars": 90291,
    "status": "assessed",
    "commit": "e1f6fbbdc250ca41ae5e6f96a3a9ef326a9c9245",
-   "ci_attested": false,
-   "component_timeouts": {},
-   "scanned_at": "2026-12-11T16:16:43.355633+00:00",
-   "rubric": "project-security-v3",
+   "ci_attested": true,
+   "component_timeouts": {
+    "gitleaks": 1800,
+    "semgrep": 1800,
+    "kics": 1800,
+    "grype": 1800
+   },
+   "scanned_at": "2026-12-15T11:12:57.572029+00:00",
+   "rubric": "project-security-v4",
    "overall": {
-    "grade": null,
-    "score": null,
+    "grade": "C",
+    "score": "78.61099911406004386773004239",
     "count": null,
-    "provisional": false
+    "provisional": true
    },
    "categories": {
     "dependency": {
@@ -4398,8 +4508,8 @@
      "count": 0
     },
     "iac": {
-     "grade": null,
-     "score": null,
+     "grade": "C",
+     "score": "78.83772233983162066800110645556728146629",
      "count": 10
     },
     "license": {
@@ -4408,18 +4518,18 @@
      "count": 0
     },
     "remediation": {
-     "grade": null,
-     "score": null,
+     "grade": "A",
+     "score": "100",
      "count": 0
     },
     "sast": {
-     "grade": null,
-     "score": null,
+     "grade": "F",
+     "score": "41.01020514433643803605431850588217216066",
      "count": 96
     },
     "secrets": {
-     "grade": null,
-     "score": null,
+     "grade": "A",
+     "score": "100",
      "count": 0
     }
    }
@@ -4431,25 +4541,30 @@
    "stars": 90061,
    "status": "assessed",
    "commit": "6858a9ad67483025f6a9432a926beb9327037be3",
-   "ci_attested": false,
-   "component_timeouts": {},
-   "scanned_at": "2026-12-11T16:18:13.106440+00:00",
-   "rubric": "project-security-v3",
+   "ci_attested": true,
+   "component_timeouts": {
+    "gitleaks": 1800,
+    "semgrep": 1800,
+    "kics": 1800,
+    "grype": 1800
+   },
+   "scanned_at": "2026-12-15T11:13:13.700196+00:00",
+   "rubric": "project-security-v4",
    "overall": {
-    "grade": null,
-    "score": null,
+    "grade": "A",
+    "score": "97.77777777777777777777777778",
     "count": null,
-    "provisional": false
+    "provisional": true
    },
    "categories": {
     "dependency": {
-     "grade": null,
-     "score": null,
+     "grade": "A",
+     "score": "100",
      "count": 0
     },
     "iac": {
-     "grade": null,
-     "score": null,
+     "grade": "A",
+     "score": "100",
      "count": 0
     },
     "license": {
@@ -4458,18 +4573,18 @@
      "count": 0
     },
     "remediation": {
-     "grade": null,
-     "score": null,
+     "grade": "A",
+     "score": "100",
      "count": 0
     },
     "sast": {
-     "grade": null,
-     "score": null,
+     "grade": "A",
+     "score": "90.00000000000000000000000000000000000000",
      "count": 4
     },
     "secrets": {
-     "grade": null,
-     "score": null,
+     "grade": "A",
+     "score": "100",
      "count": 0
     }
    }
@@ -4516,15 +4631,20 @@
    "stars": 88081,
    "status": "assessed",
    "commit": "7657031ac01184afe2cb220f5ee3545573b5e843",
-   "ci_attested": false,
-   "component_timeouts": {},
-   "scanned_at": "2026-12-11T16:27:42.451757+00:00",
-   "rubric": "project-security-v3",
+   "ci_attested": true,
+   "component_timeouts": {
+    "gitleaks": 1800,
+    "semgrep": 1800,
+    "kics": 1800,
+    "grype": 1800
+   },
+   "scanned_at": "2026-12-15T11:15:48.262745+00:00",
+   "rubric": "project-security-v4",
    "overall": {
-    "grade": null,
-    "score": null,
+    "grade": "B",
+    "score": "90.40669932475218727464778059",
     "count": null,
-    "provisional": false
+    "provisional": true
    },
    "categories": {
     "dependency": {
@@ -4533,8 +4653,8 @@
      "count": 0
     },
     "iac": {
-     "grade": null,
-     "score": null,
+     "grade": "D",
+     "score": "67.49280007911904978913276139148129209120",
      "count": 15
     },
     "license": {
@@ -4543,18 +4663,18 @@
      "count": 0
     },
     "remediation": {
-     "grade": null,
-     "score": null,
+     "grade": "A",
+     "score": "100",
      "count": 0
     },
     "sast": {
-     "grade": null,
-     "score": null,
+     "grade": "A",
+     "score": "90.80384757729336811941766097548238289917",
      "count": 27
     },
     "secrets": {
-     "grade": null,
-     "score": null,
+     "grade": "A",
+     "score": "100",
      "count": 0
     }
    }
@@ -4573,25 +4693,30 @@
    "stars": 87133,
    "status": "assessed",
    "commit": "9e49ef97f16377d901db01f3562187394828ca6a",
-   "ci_attested": false,
-   "component_timeouts": {},
-   "scanned_at": "2026-12-11T16:31:16.044932+00:00",
-   "rubric": "project-security-v3",
+   "ci_attested": true,
+   "component_timeouts": {
+    "gitleaks": 1800,
+    "semgrep": 1800,
+    "kics": 1800,
+    "grype": 1800
+   },
+   "scanned_at": "2026-12-15T11:18:06.653622+00:00",
+   "rubric": "project-security-v4",
    "overall": {
-    "grade": null,
-    "score": null,
+    "grade": "B",
+    "score": "87.14245560017728684138647583",
     "count": null,
-    "provisional": false
+    "provisional": true
    },
    "categories": {
     "dependency": {
-     "grade": null,
-     "score": null,
+     "grade": "A",
+     "score": "100",
      "count": 0
     },
     "iac": {
-     "grade": null,
-     "score": null,
+     "grade": "F",
+     "score": "53.02462293168974875608821447334439175084",
      "count": 60
     },
     "license": {
@@ -4600,18 +4725,18 @@
      "count": 0
     },
     "remediation": {
-     "grade": null,
-     "score": null,
+     "grade": "A",
+     "score": "100",
      "count": 0
     },
     "sast": {
-     "grade": null,
-     "score": null,
+     "grade": "C",
+     "score": "77.37258300203047921917298041264483074289",
      "count": 8
     },
     "secrets": {
-     "grade": null,
-     "score": null,
+     "grade": "A",
+     "score": "100",
      "count": 0
     }
    }

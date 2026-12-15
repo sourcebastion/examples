@@ -245,7 +245,7 @@ tr:target {{ outline:2px solid var(--accent); }}
 </table>
 <h2 id="methodology">Methodology</h2>
 <ul>
-<li>SourceBastion generated the grades with <code>{html.escape(", ".join(rubrics))}</code>. This update reuses existing scan evidence; it did not rescan repositories. These automated grades are not a manual security audit.</li>
+<li>SourceBastion generated the grades with <code>{html.escape(", ".join(rubrics))}</code>. We reused retained scans and rescanned selected projects at their original commits to verify coverage. These automated grades are not a manual security audit.</li>
 <li>Overall grades use the unrounded weighted score: A ≥95, B ≥80, C ≥65, D ≥40, F below 40. Serious findings can cap the letter grade. Category grades use separate thresholds.</li>
 <li>Dependency urgency uses CVSS impact and dated EPSS likelihood. Unknown urgency gives no credit or penalty. Aging can raise exposure without shortening the original response window. An overdue High CVE caps the overall grade at F.</li>
 <li><strong>Provisional</strong> means some categories could not be assessed. License exposure needs an intended-use policy. Remediation counts scored responses from the observed SourceBastion history, not a project’s entire maintenance history.</li>
