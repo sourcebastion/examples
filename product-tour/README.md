@@ -39,7 +39,7 @@ and relative links before publication. Keep the existing top-200 data unchanged.
 
 ## Landing-page report excerpt
 
-`report-row.webp` (2400×196) and `report-row-mobile.webp` (686×724) capture the
+`report-row.webp` (2400×198) and `report-row-mobile.webp` (686×726) capture the
 published `top-github-projects/index.html` table header and rank-3 row,
 `public-apis/public-apis`, using its existing desktop/mobile styles. Other rows
 and the table caption were omitted from the screenshot; source data is unchanged.
