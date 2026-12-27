@@ -36,3 +36,12 @@ This repository's existing GitHub Pages source is the `pages` branch.
 Serve the repository with a standard static HTTP server to preview. No build,
 JavaScript, third-party fonts or new provider is required. Review image content
 and relative links before publication. Keep the existing top-200 data unchanged.
+
+## Landing-page report excerpt
+
+`report-row.webp` (2400×196) and `report-row-mobile.webp` (686×724) capture the
+published `top-github-projects/index.html` table header and rank-3 row,
+`public-apis/public-apis`, using its existing desktop/mobile styles. Other rows
+and the table caption were omitted from the screenshot; source data is unchanged.
+The landing-page caption supplies the December 15, 2026 grading date and notes
+provisional coverage. The image links to the original `#rank-3` row.
