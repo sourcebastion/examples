@@ -46,5 +46,5 @@ badge styles and `GRADE_COLORS` from `sourcebastion_platform/report_presentation
 Rank, project and scanned columns, other rows and the table caption are omitted.
 Source grades/counts and provisional/unassessed status are unchanged. All 200
 published rows have a null license grade, so the excerpt retains Not assessed.
-The landing-page caption supplies the December 15, 2026 grading date and notes
-provisional coverage. The image links to the original `#rank-3` row.
+The image retains provisional and unassessed labels and links to the original
+`#rank-3` row. Dates and methodology are available in the linked report.
