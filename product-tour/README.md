@@ -39,9 +39,12 @@ and relative links before publication. Keep the existing top-200 data unchanged.
 
 ## Landing-page report excerpt
 
-`report-row.webp` (2400×198) and `report-row-mobile.webp` (686×726) capture the
-published `top-github-projects/index.html` table header and rank-3 row,
-`public-apis/public-apis`, using its existing desktop/mobile styles. Other rows
-and the table caption were omitted from the screenshot; source data is unchanged.
+`report-row.webp` (2400×236) and `report-row-mobile.webp` (686×762) present the
+published `top-github-projects/index.html` rank-3 values for
+`public-apis/public-apis`, with the application's actual `report-menu-grade`
+badge styles and `GRADE_COLORS` from `sourcebastion_platform/report_presentation.py`.
+Rank, project and scanned columns, other rows and the table caption are omitted.
+Source grades/counts and provisional/unassessed status are unchanged. All 200
+published rows have a null license grade, so the excerpt retains Not assessed.
 The landing-page caption supplies the December 15, 2026 grading date and notes
 provisional coverage. The image links to the original `#rank-3` row.
