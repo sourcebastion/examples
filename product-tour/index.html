@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SourceBastion — Workspace examples</title>
+  <meta name="description" content="Screenshots of the SourceBastion dashboard, policies, vulnerability queue and workspace sections.">
+  <style>
+    *{box-sizing:border-box}html{scroll-padding-top:1rem}body{margin:0;background:#fafaf7;color:#20251f;font:17px/1.6 system-ui,sans-serif}main,header,footer{max-width:1180px;margin:auto;padding:24px}header{border-bottom:1px solid #d6d9d2;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}a{color:#235d46;text-underline-offset:4px}a:focus-visible{outline:3px solid #235d46;outline-offset:4px}h1{font:normal clamp(36px,6vw,64px)/1.1 Georgia,serif;margin:24px 0}h2{font:normal 32px/1.2 Georgia,serif}nav{display:flex;flex-wrap:wrap;gap:8px 24px}nav a{padding:8px 0}section{margin:48px 0;scroll-margin-top:24px}img{display:block;width:100%;height:auto;border:1px solid #d6d9d2;background:white}figure{margin:20px 0}figcaption,.note{color:#535c52;font-size:15px}footer{border-top:1px solid #d6d9d2}p{max-width:850px}
+  </style>
+</head>
+<body>
+  <header><a href="https://sourcebastion.com/">SourceBastion</a><a href="../top-github-projects/">Top 200 GitHub projects: grading report</a></header>
+  <main>
+    <h1>Inside the workspace.</h1>
+    <p>Explore the dashboard and each workspace section. These screenshots show a local demonstration workspace with synthetic data, not a customer's account. Empty states and unavailable controls are shown as they appear in the application.</p>
+    <p class="note">Captured from the M111 platform preview. Scanner-policy authoring is enabled in this demo. Available controls depend on deployment configuration. Images are static examples, not interactive dashboards.</p>
+    <nav aria-label="Workspace sections">
+      <a href="#dashboard">Dashboard</a><a href="#vulnerabilities">Vulnerabilities</a>
+      <a href="#scanner-policies">Scanner policies</a><a href="#pipeline-policies">Pipeline policies</a>
+      <a href="#code-sources">Code sources</a><a href="#reports">Reports</a>
+      <a href="#scans">Scans</a><a href="#activity">Activity</a>
+      <a href="#workflows">Workflows</a><a href="#settings">Settings</a>
+    </nav>
+    <section id="dashboard"><h2>Dashboard</h2><p>Security activity, finding categories and project status in one view.</p><figure><a href="dashboard.webp"><img src="dashboard.webp" alt="Demo dashboard showing activity, findings and projects" width="1440" height="4742" loading="lazy"></a><figcaption>Synthetic workspace overview.</figcaption></figure></section>
+    <section id="vulnerabilities"><h2>Vulnerabilities</h2><p>Filter and review findings before deciding what to fix.</p><figure><a href="vulnerabilities.webp"><img src="vulnerabilities.webp" alt="Vulnerability queue containing synthetic findings" width="1440" height="1471" loading="lazy"></a><figcaption>Demonstration findings, not findings from a real repository.</figcaption></figure></section>
+    <section id="scanner-policies"><h2>Scanner policies</h2><p>Configure supported scanner settings across secrets, SAST and SCA. Controls that are not yet available remain labelled.</p><figure><a href="scanner-policies.webp"><img src="scanner-policies.webp" alt="Default scanner policy settings" width="1440" height="1691" loading="lazy"></a><figcaption>Default scanner policy with authoring enabled.</figcaption></figure></section>
+    <section id="pipeline-policies"><h2>Pipeline policies</h2><p>Set the rules and thresholds used to evaluate a pipeline.</p><figure><a href="pipeline-policies.webp"><img src="pipeline-policies.webp" alt="Pipeline policy editor with the strict template" width="1440" height="4187" loading="lazy"></a><figcaption>Example policy template, not a production policy.</figcaption></figure></section>
+    <section id="code-sources"><h2>Code sources</h2><p>Connect repositories through the supported source providers.</p><figure><a href="code-sources.webp"><img src="code-sources.webp" alt="Code Sources connection page" width="1440" height="1000" loading="lazy"></a><figcaption>No live provider accounts are connected in this demo.</figcaption></figure></section>
+    <section id="reports"><h2>Reports</h2><p>Browse project and scan reports. For published assessments, explore the <a href="../top-github-projects/">top-200 GitHub grading report</a>. It is a dated snapshot; some results remain under review or ungraded.</p><figure><a href="reports.webp"><img src="reports.webp" alt="Reports page in the demo workspace" width="1440" height="1000" loading="lazy"></a><figcaption>Example reports navigation and empty state.</figcaption></figure></section>
+    <section id="scans"><h2>Scans</h2><p>Review execution history and project scans.</p><figure><a href="scans.webp"><img src="scans.webp" alt="Scan history and filter controls" width="1440" height="2422" loading="lazy"></a><figcaption>Synthetic account, without live scan execution.</figcaption></figure></section>
+    <section id="activity"><h2>Activity</h2><p>Inspect account activity and diagnostic events.</p><figure><a href="activity.webp"><img src="activity.webp" alt="Activity page in the demo account" width="1440" height="1000" loading="lazy"></a><figcaption>Example activity view.</figcaption></figure></section>
+    <section id="workflows"><h2>CI workflows</h2><p>See the workspace's CI workflow view. Read the <a href="https://sourcebastion.com/examples#example-ci">CI configuration example</a> for a concrete workflow.</p><figure><a href="workflows.webp"><img src="workflows.webp" alt="CI workflows page" width="1440" height="1000" loading="lazy"></a><figcaption>Workflow empty state in the demonstration account.</figcaption></figure></section>
+    <section id="settings"><h2>Settings</h2><p>Manage profile, sessions, account access and billing from one place.</p><figure><a href="settings.webp"><img src="settings.webp" alt="Synthetic account settings and billing sections" width="1440" height="5372" loading="lazy"></a><figcaption>Only disposable fixture identities are shown.</figcaption></figure></section>
+  </main>
+  <footer><a href="https://sourcebastion.com/buy">See plans</a> · <a href="https://sourcebastion.com/examples">CI and remediation examples</a></footer>
+</body>
+</html>
